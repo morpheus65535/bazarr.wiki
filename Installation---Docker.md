@@ -7,7 +7,7 @@ docker create \
     -v /etc/localtime:/etc/localtime:ro \
     -v /etc/timezone:/etc/timezone:ro \
     -v /path/to/series/directory:/tv \
-    v /path/to/config/directory/on/host:/bazarr/data \
+    -v /path/to/config/directory/on/host:/bazarr/data \
     -p 6767:6767 \
     --restart=always \
     morpheus65535/bazarr:latest
