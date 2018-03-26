@@ -8,8 +8,9 @@ Windows:
 * Install [Python 2.7](http://www.python.org/download/releases/2.7.3/)
 * Open up CMD and go to the folder you want to install bazarr. Something like Program Files.
 * Run `git clone https://github.com/morpheus65535/bazarr.git`.
+* Go to bazarr folder `cd bazarr`
 * Run `pip install -r requirements.txt` to install dependencies.
-* You can now start bazarr via `bazarr.py` to start bazarr.
+* You can now start bazarr via `python bazarr.py` to start bazarr.
 * Open your browser and go to `http://localhost:6767/`
 
 OS X:
