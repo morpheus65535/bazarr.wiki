@@ -19,7 +19,7 @@ docker create \
 * `-e PUID` for for UserID - see below for explanation
 * `-e TZ` for timezone information, eg America/Toronto
 
-##Localtime
+## Localtime
 It is important that you either set -v /etc/localtime:/etc/localtime:ro or the TZ variable.
 
 ## User / Group Identifiers:
