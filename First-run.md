@@ -16,7 +16,7 @@
 
 ## 4 - On each series page:
 *	You should see episode files available on disk (this could take time), existing subtitles (this will definitely took time) and missing subtitles (in case you requested some and they aren't already existing).
-*	If you don't see your episodes right now, wait some more time. It take time to do the initial synchronization between Sonarr and Bazarr. Scanning from disk to analyze existing subtitles is a long process (from 1 to 20 episodes by minute depending on hardware).
+*	If you don't see your episodes right now, wait some more time. It take time to do the initial synchronization between Sonarr and Bazarr. Scanning from disk to analyze existing subtitles is a long process (from 1 to 20 episodes by second depending on hardware).
 
 ## 5 - On "Wanted" page, you should see all the episodes who have missing subtitles.
 
