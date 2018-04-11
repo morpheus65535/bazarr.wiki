@@ -31,5 +31,5 @@ Linux:
 * 'cd' to the folder of your choosing.
 * Run `git clone https://github.com/morpheus65535/bazarr.git`
 * Run `pip install -r requirements.txt` to install dependencies.
-* You can now start bazarr via `sudo python bazarr.py` to start bazarr. Python must be run with sudo because Bazarr need to use pip.
+* You can now start bazarr via `python bazarr.py` to start bazarr.
 * Open your browser and go to `http://localhost:6767/`
