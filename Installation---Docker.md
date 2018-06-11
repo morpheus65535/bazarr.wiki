@@ -1,6 +1,14 @@
 ## Docker:
 You can use [this image](https://hub.docker.com/r/morpheus65535/bazarr) to quickly build your own isolated app container. It's based on the Linux instructions above. For more info about Docker check out the [official website](https://www.docker.com).
 
+## Compatibility:
+Thanks to [etheld](https://github.com/etheld), you can run Bazarr multi architecture image on the following architecture:
+* amd64
+* armhf
+* arm64
+
+## Container creation:
+
 ```
 docker create \
     --name=bazarr \
