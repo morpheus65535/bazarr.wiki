@@ -1,7 +1,7 @@
 ## 1 - Go to "Settings" page.
 ### In "General" tab:
 *	Configure Bazarr settings (listening ip and port, base url and log level).
-*       Enable the required integration (Sonarr and/or Radarr).
+*	Enable the required integration (Sonarr and/or Radarr).
 *	Configure Path Mappings only if you need it. Typical use case: Sonarr/Radarr access episode files trough local path (D:\episodes\file.mkv) but Bazarr access those same episode/movie files trough a network share (\\server\episodes\file.mkv). In this case, you would be configuring Path Substitutions like this: D:\episodes --> \\server\episodes. If you don't set this correctly, you'll get http error 500 later down the road.
 *	Configure updates. Recommended values are "master" and automatic enabled.
 ### In "Sonarr" tab:
