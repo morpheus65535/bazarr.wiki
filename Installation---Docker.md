@@ -14,6 +14,7 @@ docker create \
     --name=bazarr \
     -p 6767:6767 \
     -v /path/to/series/directory:/tv \
+    -v /path/to/movies/directory:/movies \
     -v /path/to/config/directory/on/host:/bazarr/data \
     -e TZ=America/Toronto \
     --restart=always \
@@ -23,6 +24,7 @@ docker create \
 * `-p 6767` - the port(s)
 * `-v /bazarr/data` - Bazarr Application Data
 * `-v /tv` - Your Series Folder
+* `-v /movies` - Your Movies Folder
 * `-e PGID` for for GroupID - see below for explanation
 * `-e PUID` for for UserID - see below for explanation
 * `-e TZ` for timezone information, eg America/Toronto
