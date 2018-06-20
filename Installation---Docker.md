@@ -3,9 +3,9 @@ You can use [this image](https://hub.docker.com/r/morpheus65535/bazarr) to quick
 
 ## Compatibility:
 Thanks to [etheld](https://github.com/etheld), you can run Bazarr multi architecture image on the following architecture:
-* amd64
-* armhf
-* arm64
+* amd64 - morpheus65535/bazarr:latest
+* armhf - morpheus65535/bazarr:armhf-latest
+* arm64 - morpheus65535/bazarr:arm64-latest
 
 ## Container creation:
 
