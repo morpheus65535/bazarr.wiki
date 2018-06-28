@@ -1,3 +1,5 @@
+## Bazarr is not intended to be use on a temporary download folder like you could do with a post-processing script. It need to have read/write access to your media library (the same way Sonarr and Radarr do). Don't try to use it another, you're going to fail and end up asking why.
+
 ## 1 - Go to "Settings" page.
 ### In "General" tab:
 *	Configure Bazarr settings (listening ip and port, base url and log level).
