@@ -8,8 +8,7 @@ Windows:
 * Install Python 2.7.x (latest) from [this link](https://www.python.org/downloads/windows/)
 * Open up CMD and go to the folder you want to install bazarr. Something like Program Files.
 * Run `git clone https://github.com/morpheus65535/bazarr.git`.
-* Go to bazarr folder `cd bazarr`
-* Run `pip install -r requirements.txt` to install dependencies.
+* Go to bazarr folder `cd bazarr`.
 * You can now start bazarr via `python bazarr.py` to start bazarr.
 * Open your browser and go to `http://localhost:6767/`
 
@@ -19,8 +18,7 @@ OS X:
 * Open up `Terminal`
 * Go to your App folder `cd /Applications`
 * Run `git clone https://github.com/morpheus65535/bazarr.git`
-* Go to bazarr folder `cd bazarr`
-* Run `pip install -r requirements.txt` to install dependencies.
+* Go to bazarr folder `cd bazarr`.
 * You can now start bazarr via `python bazarr.py` to start bazarr.
 * Open your browser and go to `http://localhost:6767/`
 
@@ -29,7 +27,6 @@ Linux:
 * (Ubuntu / Debian) Install [GIT](http://git-scm.com/) and JPEG support with `apt-get install git-core libjpeg8-dev`
 * (Fedora / CentOS) Install [GIT](http://git-scm.com/) with `yum install git`
 * 'cd' to the folder of your choosing.
-* Run `git clone https://github.com/morpheus65535/bazarr.git`
-* Run `pip install -r requirements.txt` to install dependencies.
+* Run `git clone https://github.com/morpheus65535/bazarr.git`.
 * You can now start bazarr via `python bazarr.py` to start bazarr.
 * Open your browser and go to `http://localhost:6767/`
