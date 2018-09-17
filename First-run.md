@@ -8,10 +8,10 @@
 *	Configure updates. Recommended values are "master" and automatic enabled.
 ### In "Sonarr" tab:
 *	Configure Sonarr ip, port, base url, SSL and API key.
-*       Test your Sonarr configuration.
+*	Test your Sonarr configuration.
 ### In "Radarr" tab:
 *	Configure Radarr ip, port, base url, SSL and API key.
-*       Test your Radarr configuration.
+*	Test your Radarr configuration.
 ### In "Subliminal" tab:
 *	Configure enabled providers and enabled languages. Enabled languages are those that you are going to be able to assign to a series later. Choose if you want Bazarr to manage only one language per series (you wont be able to have multiple subtitles files with language code in filename).
 ### Save those settings and restart Bazarr if required.
