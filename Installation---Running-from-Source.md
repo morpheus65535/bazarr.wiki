@@ -24,7 +24,7 @@ OS X:
 
 Linux:
 
-* (Ubuntu / Debian) Install [GIT](http://git-scm.com/) and JPEG support with `apt-get install git-core libjpeg8-dev`
+* (Ubuntu / Debian) Install [GIT](http://git-scm.com/) with `apt-get install git-core`
 * (Fedora / CentOS) Install [GIT](http://git-scm.com/) with `yum install git`
 * 'cd' to the folder of your choosing.
 * Run `git clone https://github.com/morpheus65535/bazarr.git`.
