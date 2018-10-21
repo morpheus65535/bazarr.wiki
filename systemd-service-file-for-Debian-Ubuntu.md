@@ -1,3 +1,5 @@
+## Be aware that this is provided as-is without any support from the team.
+
 This is a systemd service file created by a user (@neuman1812) of Bazarr. It assume you've installed Bazarr in: `/opt/bazarr`.
 
 You have to create a `bazarr.service` file in `/etc/systemd/system` that would contain the following text:
