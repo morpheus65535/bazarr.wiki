@@ -1,6 +1,6 @@
 ## Running from Source
 
-bazarr require Python 2.7.13 or greater and can be run from source. This will use *git* as updater, so make sure that is installed.
+bazarr require Python 2.7.13 or greater (**v3 not supported**) and can be run from source. This will use *git* as updater, so make sure that is installed.
 
 Windows:
 
