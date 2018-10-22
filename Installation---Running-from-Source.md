@@ -5,7 +5,7 @@ bazarr require Python 2.7.13 or greater and can be run from source. This will us
 Windows:
 
 * Install [GIT](http://git-scm.com/)
-* Install Python 2.7.13 or greater (latest is good) from [this link](https://www.python.org/downloads/windows/)
+* Install Python 2.7.13 or greater (latest is good) from [this link](https://www.python.org/downloads/release/python-2715/)
 * Open up CMD and go to the folder you want to install bazarr. Something like Program Files.
 * Run `git clone https://github.com/morpheus65535/bazarr.git`.
 * Go to bazarr folder `cd bazarr`.
