@@ -1,4 +1,4 @@
-Here's the contents of the Upstart file I made for Debian/Ubuntu.
+## Be aware that this is provided as-is without any support from the team.
 
 This is an init upstart file. It assumes you've installed Bazarr in:
 /opt/bazarr
