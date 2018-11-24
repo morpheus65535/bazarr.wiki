@@ -5,7 +5,9 @@
 * Autostart on Linux
   * [Systemd](/morpheus65535/bazarr/wiki/systemd-service-file-for-Debian-Ubuntu)
   * [Upstart](/morpheus65535/bazarr/wiki/Upstart-script-for-Debian-Ubuntu)
-* [Reverse Proxy](/morpheus65535/bazarr/wiki/Reverse-proxy)
+* Reverse Proxy
+  * [Nginx](/morpheus65535/bazarr/wiki/Reverse-proxy-Nginx)
+  * [Apache](/morpheus65535/bazarr/wiki/Reverse-proxy-Apache)
 
 ---
 
