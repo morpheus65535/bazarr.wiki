@@ -1,7 +1,7 @@
 ![Wizard - Sonarr](https://github.com/morpheus65535/bazarr/blob/master/screenshot/0-wizard/wizard-3-sonarr.png?raw=true)
 ## Connection settings
 ### Settings validation:
-You have to click the "Test" button after filling in the other fields. You can go further until the test is successful.
+You have to click the "Test" button after filling in the other fields. You can't go further until the test is successful.
 ### Use Sonarr:
 Enable this to use Sonarr integration. Required if you want to get subtitles for your series.
 ### Hostname or IP address:
