@@ -1,5 +1,45 @@
-  * Wizard
-    * [General](https://github.com/morpheus65535/bazarr/wiki/Wizard---General)
-    * [Subliminal](https://github.com/morpheus65535/bazarr/wiki/Wizard---Subliminal)
-    * [Sonarr](https://github.com/morpheus65535/bazarr/wiki/Wizard---Sonarr)
-    * [Radarr](https://github.com/morpheus65535/bazarr/wiki/Wizard---Radarr)
+**Getting Started**
+* [[Installation-Docker]]
+* [[Installation-Running-from-Source]]
+* Autostart on Linux
+  * [[systemd-service-file-for-Debian-Ubuntu]]
+  * [[Upstart-script-for-Debian-Ubuntu]]
+
+---
+
+**Additional Configuration**
+* [[Updating]]
+* [[Reverse proxy]]
+* [[Release Branches]]
+
+---
+
+**Wizard**
+* [[Wizard-General]]
+* [[Wizard-Subliminal]]
+* [[Wizard-Sonarr]]
+* [[Wizard-Radarr]]
+
+---
+
+**Series**
+
+---
+
+**Movies**
+
+---
+
+**History**
+
+---
+
+**Wanted**
+
+---
+
+**Settings**
+
+---
+
+**System**
