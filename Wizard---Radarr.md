@@ -1,4 +1,4 @@
-![Wizard - Radarr](https://github.com/morpheus65535/bazarr/blob/master/screenshot/0-wizard/wizard-3-radarr.png?raw=true)
+![Wizard - Radarr](https://github.com/morpheus65535/bazarr/blob/master/screenshot/0-wizard/wizard-4-radarr.png?raw=true)
 ## Connection settings
 ### Settings validation:
 You have to click the "Test" button after filling in the other fields. You can't go further until the test is successful.
