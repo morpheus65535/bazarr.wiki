@@ -1,1 +1,1 @@
-To help you start, please at the link to the right of this page.
+To help you start, please use the link in the sidebar to the right.
