@@ -12,3 +12,6 @@ Mainly used by those who expose Sonarr behind a reverse proxy (ex.: /sonarr).
 Enable this if your Sonarr instance is exposed trough SSL.
 ### API key:
 Enter your Sonarr API key here.
+## Synchronization
+### Full sync frequency:
+Choose the frequency used for full refresh of subtitles available on disk.
