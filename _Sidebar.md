@@ -1,24 +1,25 @@
 **Getting Started**
-* [[Installation-Docker]]
-* [[Installation-Running-from-Source]]
+* Installation
+  * [Docker](/morpheus65535/bazarr/wiki/Installation-Docker)
+  * [Running from source](/morpheus65535/bazarr/wiki/Installation-Running-from-Source)
 * Autostart on Linux
-  * [[systemd-service-file-for-Debian-Ubuntu]]
-  * [[Upstart-script-for-Debian-Ubuntu]]
+  * [Systemd](/morpheus65535/bazarr/wiki/systemd-service-file-for-Debian-Ubuntu)
+  * [Upstart](/morpheus65535/bazarr/wiki/Upstart-script-for-Debian-Ubuntu)
 
 ---
 
 **Additional Configuration**
-* [[Updating]]
-* [[Reverse proxy]]
-* [[Release Branches]]
+* [Updating](/morpheus65535/bazarr/wiki/Updating)
+* [Reverse Proxy](/morpheus65535/bazarr/wiki/Reverse-proxy)
+* [Release Branches](/morpheus65535/bazarr/wiki/Release-Branches)
 
 ---
 
 **Wizard**
-* [[Wizard-General]]
-* [[Wizard-Subliminal]]
-* [[Wizard-Sonarr]]
-* [[Wizard-Radarr]]
+* [General](/morpheus65535/bazarr/wiki/Wizard-General)
+* [Subliminal](/morpheus65535/bazarr/wiki/Wizard-Subliminal)
+* [Sonarr](/morpheus65535/bazarr/wiki/Wizard-Sonarr)
+* [Radarr](/morpheus65535/bazarr/wiki/Wizard-Radarr)
 
 ---
 
