@@ -21,6 +21,7 @@
 * Settings
   * [General](/morpheus65535/bazarr/wiki/Settings-General)
 
+
 ---
 
 **Usage**
