@@ -19,6 +19,7 @@
   * [Radarr](/morpheus65535/bazarr/wiki/Wizard-Radarr)
 
 * Settings
+  * [General](/morpheus65535/bazarr/wiki/Settings-General)
 
 ---
 
