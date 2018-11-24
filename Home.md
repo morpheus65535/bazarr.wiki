@@ -19,6 +19,12 @@
   * [Radarr](/morpheus65535/bazarr/wiki/Wizard-Radarr)
 
 * Settings
+  * [General](/morpheus65535/bazarr/wiki/Settings-General)
+  * [Sonarr](/morpheus65535/bazarr/wiki/Settings-Sonarr)
+  * [Radarr](/morpheus65535/bazarr/wiki/Settings-Radarr)
+  * [Subliminal](/morpheus65535/bazarr/wiki/Settings-Subliminal)
+  * [Notifications](/morpheus65535/bazarr/wiki/Settings-Notifications)
+
 
 ---
 
