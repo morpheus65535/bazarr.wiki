@@ -9,7 +9,7 @@ Enter the hostname or the IP address of the computer running your Sonarr instanc
 ### Listening port:
 Enter the TCP port of your Sonarr instance. Default is 8989.
 ### Base URL:
-Mainly used by those who expose Sonarr behind a reverse proxy (ex.: /sonarr).
+Mainly used by those who expose Sonarr behind a reverse proxy (ex.: /sonarr). Don't forget the leading slash. In fact, it should look exactly the same as in Sonarr settings.
 ### SSL enabled:
 Enable this if your Sonarr instance is exposed trough SSL.
 ### API key:
