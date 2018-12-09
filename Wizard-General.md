@@ -10,13 +10,11 @@ This option give your the opportunity to serve Bazarr in a sub-directory. Ex.: `
 You should only use this section if Sonarr and Bazarr use a different path to access the same episode file (.mkv).
 
 Ex.:
-* Sonarr path to an episode: `/media/tv/seriesX/seasonX/episodeX.mkv`
+* Sonarr path to an episode: `/media/tv_shows/seriesX/seasonX/episodeX.mkv`
 * Bazarr path for the same episode: `\\nas\tv\seriesX\seasonX\episodeX.mkv`
 
 The common part of both path can be discarded and you should use those values:
-### Path for Sonarr:
-`/media/tv/`
-### Path for Bazarr:
-`\\nas\tv\`
+* Path for Sonarr: `/media/tv_shows/`
+* Path for Bazarr: `\\nas\tv\`
 ## Path Mappings for movies:
 Same as previous one but for Radarr vs Bazarr.
