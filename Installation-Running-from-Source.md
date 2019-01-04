@@ -7,7 +7,7 @@ Windows:
 * Install [GIT](http://git-scm.com/)
 * Install Python 2.7.13 or greater (latest is good) from [this link](https://www.python.org/downloads/release/python-2715/)
 * Install gevent Python module using `pip install gevent`.
-* Open up CMD and go to the folder you want to install bazarr. Something like Program Files.
+* Open up CMD and go to the folder you want to install bazarr. Do not use `C:\Program Files` or `C:\Program Files (x86)` as you could run into strange issues. Something like `C:\bazarr` is a better choice.
 * Run `git clone https://github.com/morpheus65535/bazarr.git`.
 * Go to bazarr folder `cd bazarr`.
 * You can now start bazarr via `python bazarr.py` to start bazarr.
