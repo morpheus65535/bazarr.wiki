@@ -29,7 +29,7 @@ Linux:
 
 * (Ubuntu / Debian) Install [GIT](http://git-scm.com/) with `apt-get install git-core python-pip`
 * (Fedora / CentOS) Install [GIT](http://git-scm.com/) with `yum install git python-pip`
-* (Raspbian) Install `python-dev` with `apt-get install python-dev`
+* (Raspbian and maybe other ARM based distro) Install `python-dev` with `apt-get install python-dev`
 * Upgrade Python to version 2.7.13 or greater.
 * Install gevent Python module using `pip install gevent`.
 * 'cd' to the folder of your choosing.
