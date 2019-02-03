@@ -2,6 +2,7 @@
 * Installation
   * [Docker](/morpheus65535/bazarr/wiki/Installation-Docker)
   * [Running from source](/morpheus65535/bazarr/wiki/Installation-Running-from-Source)
+  * [FreeBSD](/morpheus65535/bazarr/wiki/Installation-FreeBSD)
 * Autostart on Linux
   * [Systemd](/morpheus65535/bazarr/wiki/systemd-service-file-for-Debian-Ubuntu)
   * [Upstart](/morpheus65535/bazarr/wiki/Upstart-script-for-Debian-Ubuntu)
