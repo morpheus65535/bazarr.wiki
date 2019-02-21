@@ -1,5 +1,7 @@
 ## Be aware that this is provided as-is without any support from the team.
 
+It is assumed that you've followed the installation instructions described here: https://github.com/morpheus65535/bazarr/wiki/Installation-Running-from-Source.
+
 This is an init upstart file. It assumes you've installed Bazarr in:
 /opt/bazarr
 
