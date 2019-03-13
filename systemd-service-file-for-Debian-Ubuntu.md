@@ -19,6 +19,7 @@ Type=simple
 ExecStart=/usr/bin/python /opt/bazarr/bazarr.py
 TimeoutStopSec=20
 KillMode=process
+KillSignal=SIGINT
 Restart=on-failure
 
 [Install]
