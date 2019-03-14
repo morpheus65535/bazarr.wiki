@@ -8,6 +8,8 @@
   * [Upstart](/morpheus65535/bazarr/wiki/Upstart-script-for-Debian-Ubuntu)
 * Autostart on Windows
   * [NSSM](/morpheus65535/bazarr/wiki/Using-NSSM-on-Windows)
+* Autostart on MacOS
+  * [LaunchAgent](/morpheus65535/bazarr/wiki/LaunchAgent-on-MacOS)
 * Reverse Proxy
   * [Nginx](/morpheus65535/bazarr/wiki/Reverse-proxy-Nginx)
   * [Apache](/morpheus65535/bazarr/wiki/Reverse-proxy-Apache)
