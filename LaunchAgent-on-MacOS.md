@@ -1,12 +1,12 @@
-As-is, the LaunchAgent expects bazarr to be cloned or installed at /Applications/bazarr. If this is counter to other documentation I recommend amending the file contents.
+As-is, the LaunchAgent expects bazarr to be cloned or installed at `/Applications/bazarr`. If this is counter to other documentation I recommend amending the file contents.
 
 You have to be running Python installed through Brew.
 
-The LaunchAgent should be named com.github.morpheus65535.bazarr.plist - again, if you'd like something else, update the Label in the file itself as well.
+The LaunchAgent should be named `com.github.morpheus65535.bazarr.plist` - again, if you'd like something else, update the Label in the file itself as well.
 
-The file is installed to ~/Library/LaunchAgents and the service will start when the user logs into the system. After installation, the service can be started immediately by running launchctl load ~/Library/LaunchAgents/com.github.morpheus65535.bazarr.plist. The service can be stopped by running the same command replacing load with unload.
+The file is installed to `~/Library/LaunchAgents` and the service will start when the user logs into the system. After installation, the service can be started immediately by running launchctl load `~/Library/LaunchAgents/com.github.morpheus65535.bazarr.plist`. The service can be stopped by running the same command replacing load with unload.
 
-Logs are written to /usr/local/var/log/bazarr.log.
+Logs are written to `/usr/local/var/log/bazarr.log`.
 
 Here's the file:
 
