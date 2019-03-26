@@ -29,7 +29,7 @@ Linux:
 
 * (Ubuntu / Debian) Install [GIT](http://git-scm.com/) with `apt-get install git-core python-pip`
 * (Fedora / CentOS) Install [GIT](http://git-scm.com/) with `yum install git python-pip`
-* (Raspbian and maybe other ARM based distro) Install `python-dev` with `apt-get install python-dev`
+* (Raspbian and maybe other ARM based distro) Install `python-dev` with `apt-get install python-libxml2 python-lxml`
 * Upgrade Python to version 2.7.13 or greater.
 * 'cd' to the folder of your choosing.
 * Run `git clone https://github.com/morpheus65535/bazarr.git`.
