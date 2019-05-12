@@ -2,29 +2,28 @@
 
 It is assumed that you've followed the installation instructions described here: https://github.com/morpheus65535/bazarr/wiki/Installation-Running-from-Source.
 
-This is a systemd service file created by a user (@neuman1812) of Bazarr. It assume you've installed Bazarr in: `/opt/bazarr`.
+This is a systemd service file created by users of Bazarr. It assume you've installed Bazarr in: `/opt/bazarr`.
 
 You have to create a `bazarr.service` file in `/etc/systemd/system` that would contain the following text:
 
 ```
 [Unit]
-Description=bazarr Daemon
+Description=Bazarr Daemon
 After=syslog.target network.target
 
 [Service]
-User=pi  (or user name of choice)
-Group=pi
-
+WorkingDirectory=/opt/bazarr/
+User=your_user(username of your choice)
+Group=your_group(group of your choice)
+UMask=0002
+Restart=on-failure
+RestartSec=5
 Type=simple
 ExecStart=/usr/bin/python /opt/bazarr/bazarr.py
-TimeoutStopSec=20
-KillMode=process
 KillSignal=SIGINT
-Restart=on-failure
+TimeoutStopSec=20
+SyslogIdentifier=bazarr
 
 [Install]
 WantedBy=multi-user.target
 ```
-
-@neuman1812 says:
-> This is tested and working on my Raspberry pi 3, running Debian Stretch and python 2.7.13
