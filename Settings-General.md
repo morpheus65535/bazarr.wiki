@@ -8,6 +8,10 @@ Should be an available TCP port on the computer running Bazarr. Default is 6767 
 This option give your the opportunity to serve Bazarr in a sub-directory. Ex.: `http://127.0.0.1:6767/bazarr/` instead of the default `http://127.0.0.1:6767/`
 ### Enable debug logging:
 This option enable debug logging and should be enabled for a short period to facilitate debugging process.
+### Enable chmod:
+This option, only available on *nix based operating system, give the possibility to set permission on subtitles file created by Bazarr.
+### Set subtitle file permissions to:
+This field is used to specify the desired permission to be applied on subtitles file. You can take a look at Plex [Linux Permissions Guide](https://support.plex.tv/articles/200288596-linux-permissions-guide/) for reference.
 ### Page size:
 Give the opportunity to select how many items are showed on each page.
 ## Proxy settings
