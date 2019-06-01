@@ -12,7 +12,7 @@ Prior to doing those step, you first need to install Bazarr: https://github.com/
         * Please note that running Bazarr from the `Program Files` or `Program Files (x86)` directories may cause issues.
 5. Under `Process Tab`, make sure to uncheck `Console Windows`.
 6. Click the `Install Service` button
-7. Use the `command nssm start bazarr` to initiate bazarr. It should autostart going forward.
+7. Use the command `nssm start bazarr` to initiate bazarr. It should autostart going forward.
 
 `nssm edit bazarr` will open up the GUI for further edits.  
 `nssm restart bazarr` will restart bazarr.  
