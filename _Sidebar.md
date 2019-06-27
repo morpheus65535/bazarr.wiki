@@ -1,5 +1,6 @@
 **Getting Started**
 * Installation
+  * [Windows](/morpheus65535/bazarr/wiki/Installation-Windows)
   * [Docker](/morpheus65535/bazarr/wiki/Installation-Docker)
   * [Running from source](/morpheus65535/bazarr/wiki/Installation-Running-from-Source)
   * [FreeBSD](/morpheus65535/bazarr/wiki/Installation-FreeBSD)
