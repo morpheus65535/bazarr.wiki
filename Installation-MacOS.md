@@ -23,7 +23,7 @@ How To Install Bazarr on Mac OS 10.14 in Terminal
 `pip install virtualenv`
  
 7. Create A Python 2.7 Virtual Environment
-`virtualenv -p /usr/bin/python2.7 venv`
+`virtualenv -p /usr/local/bin/python venv`
  
 8. Activate The Virtual Environment
 `source venv/bin/activate`
