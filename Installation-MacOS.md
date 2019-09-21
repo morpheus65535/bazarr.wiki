@@ -38,7 +38,7 @@ How To Install Bazarr on Mac OS 10.14 in Terminal
 `cd bazarr`
  
 12. Install bazarr requirements
-`pip install -r requirements.txt`
+`python -m pip install -r requirements.txt`
 
 13. Run bazarr
 `Python bazarr.py`
