@@ -27,3 +27,5 @@ SyslogIdentifier=bazarr
 [Install]
 WantedBy=multi-user.target
 ```
+
+Then you need to enable the service using `sudo systemctl enable bazarr`
