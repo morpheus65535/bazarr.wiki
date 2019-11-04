@@ -10,6 +10,7 @@ You have to create a `bazarr.service` file in `/etc/systemd/system` that would c
 [Unit]
 Description=Bazarr Daemon
 After=syslog.target network.target
+# After=syslog.target network.target sonarr.service radarr.service
 
 [Service]
 WorkingDirectory=/opt/bazarr/
@@ -23,6 +24,7 @@ ExecStart=/usr/bin/python /opt/bazarr/bazarr.py
 KillSignal=SIGINT
 TimeoutStopSec=20
 SyslogIdentifier=bazarr
+ExecStartPre=/bin/sleep 30
 
 [Install]
 WantedBy=multi-user.target
