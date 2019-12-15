@@ -34,7 +34,7 @@
   * [Notifications](/morpheus65535/bazarr/wiki/Settings-Notifications)
 * FAQ's & More
 
-  -  [After Install](/morpheus65535/bazarr/wiki/After-Install)
+  -  [First time installation/configuration](/morpheus65535/bazarr/wiki/After-Install)
 ---
 
 **Usage**

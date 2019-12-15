@@ -1,4 +1,4 @@
-## After - Install
+## First time installation/configuration
 
 After you installed everything it's best to check all your settings,
 
