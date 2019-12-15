@@ -32,7 +32,9 @@
   * [Radarr](/morpheus65535/bazarr/wiki/Settings-Radarr)
   * [Subliminal](/morpheus65535/bazarr/wiki/Settings-Subliminal)
   * [Notifications](/morpheus65535/bazarr/wiki/Settings-Notifications)
+* FAQ's & More
 
+  -  [After Install](/morpheus65535/bazarr/wiki/After-Install)
 ---
 
 **Usage**

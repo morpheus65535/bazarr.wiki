@@ -1,4 +1,5 @@
 **Getting Started**
+
 * Installation
   * [Windows](/morpheus65535/bazarr/wiki/Installation-Windows)
   * [Docker](/morpheus65535/bazarr/wiki/Installation-Docker)
@@ -33,7 +34,13 @@
   * [Subliminal](/morpheus65535/bazarr/wiki/Settings-Subliminal)
   * [Notifications](/morpheus65535/bazarr/wiki/Settings-Notifications)
 
----
+* FAQ's & More
+
+  -  [After Install](/morpheus65535/bazarr/wiki/After-Install)
+
+  
+
+------
 
 **Usage**
 
