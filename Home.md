@@ -5,6 +5,7 @@
   * [MacOS](/morpheus65535/bazarr/wiki/Installation-MacOS)
   * [Running from source](/morpheus65535/bazarr/wiki/Installation-Running-from-Source)
   * [FreeBSD](/morpheus65535/bazarr/wiki/Installation-FreeBSD)
+  * [Synology](/morpheus65535/bazarr/wiki/Installation-Synology)
 * Autostart on Linux
   * [Systemd](/morpheus65535/bazarr/wiki/systemd-service-file-for-Debian-Ubuntu)
   * [Upstart](/morpheus65535/bazarr/wiki/Upstart-script-for-Debian-Ubuntu)
@@ -31,7 +32,6 @@
   * [Radarr](/morpheus65535/bazarr/wiki/Settings-Radarr)
   * [Subliminal](/morpheus65535/bazarr/wiki/Settings-Subliminal)
   * [Notifications](/morpheus65535/bazarr/wiki/Settings-Notifications)
-
 
 ---
 
