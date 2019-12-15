@@ -8,6 +8,7 @@ Should be an available TCP port on the computer running Bazarr. Default is 6767 
 This option give your the opportunity to serve Bazarr in a sub-directory. Ex.: `http://127.0.0.1:6767/bazarr/` instead of the default `http://127.0.0.1:6767/`
 ## Path Mappings for shows:
 You should only use this section if Sonarr and Bazarr use a different path to access the same episode file (.mkv).
+(for example if you run Sonarr on a different device then Bazarr or have a Synology and mix packages with dockers.)
 
 Ex.:
 * Sonarr path to an episode: `/media/tv_shows/seriesX/seasonX/episodeX.mkv`
