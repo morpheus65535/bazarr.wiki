@@ -36,8 +36,9 @@
 
 * FAQ's & More
 
-  -  [First time installation/configuration](/morpheus65535/bazarr/wiki/First-time-installation-configuration)
-
+  -  [First time installation
+   and configuration](/morpheus65535/bazarr/wiki/First-time-installation-configuration)
+  
   
 
 ------
