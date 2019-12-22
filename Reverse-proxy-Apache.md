@@ -1,10 +1,6 @@
-# Reverse Proxy - Apache
-
-------
 
 
-
-### Using Apache 2.3.12 or greater and /bazarr/ base url:
+## Using Apache 2.3.12 or greater and /bazarr/ base url:
 
 *Apache 2.3.12 or greater is required to support `AllowEncodedSlashes NoDecode` which is required for Sonarr/Radarr config testing.*
 

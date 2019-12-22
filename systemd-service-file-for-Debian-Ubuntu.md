@@ -6,7 +6,7 @@ This is a systemd service file created by users of Bazarr. It assume you've inst
 
 You have to create a `bazarr.service` file in `/etc/systemd/system` that would contain the following text:
 
-```
+```php
 [Unit]
 Description=Bazarr Daemon
 After=syslog.target network.target
@@ -31,3 +31,4 @@ WantedBy=multi-user.target
 ```
 
 Then you need to enable the service using `sudo systemctl enable bazarr`
+

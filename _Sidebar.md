@@ -31,7 +31,7 @@
   * [General](/morpheus65535/bazarr/wiki/Settings-General)
   * [Sonarr](/morpheus65535/bazarr/wiki/Settings-Sonarr)
   * [Radarr](/morpheus65535/bazarr/wiki/Settings-Radarr)
-  * [Subtitles](/morpheus65535/bazarr/wiki/Settings-Subtitles)
+  * [Subtitles](/morpheus65535/bazarr/wiki/Settings-Sublimnal)
   * [Notifications](/morpheus65535/bazarr/wiki/Settings-Notifications)
 
 * FAQ's & More

@@ -1,7 +1,3 @@
-# Installation - FreeBSD
-
-------
-
 
 
 Instruction as provided by @Derkades:

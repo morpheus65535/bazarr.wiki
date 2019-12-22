@@ -1,7 +1,3 @@
-# Installation - Docker
-
-------
-
 
 
 >NOTE: I no longer support the official bazarr docker image.

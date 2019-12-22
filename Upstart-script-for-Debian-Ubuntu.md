@@ -7,7 +7,7 @@ This is an init upstart file. It assumes you've installed Bazarr in:
 
 You have to create a bazarr.conf file in /etc/init/ (sudo nano /etc/init/bazarr.conf) that would contain the following text:
 
-```
+```php
 description "Upstart Script to run Bazarr as a service on Ubuntu/Debian based systems, as well as others"
 author "A Bazarr User"
 
@@ -32,3 +32,4 @@ script
 end script
 ```
 Tested on linux mint 17.2 XFCE (Ubuntu 14.04) / python 2.7.12
+

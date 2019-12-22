@@ -1,7 +1,3 @@
-# Installation - MacOS (from source)
-
-------
-
 
 
 bazarr require Python 2.7.13 or greater (**system Python 2.7.10 or version 3.x not supported**) and can be run from source. This will use *git* as updater, so make sure that it's installed.

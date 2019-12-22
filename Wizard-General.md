@@ -1,18 +1,16 @@
-# Wizzard - General (General Settings)
 
-------
 
 ## Start-Up
 
 ![](images/image-20191221150220886.png)
 
-### 1 - Listening IP address:
+#### 1 - Listening IP address:
 
 Should be the local IPv4 address of the computer running Bazarr. **Leave it as `0.0.0.0` if you want to listen on every available IP address (recommended). If you are running inside a docker container, that's the recommended value.**
-### 2 - Listening port:
+#### 2 - Listening port:
 
 Should be an available TCP port on the computer running Bazarr. Default is 6767 and is the recommended value.
-### 3 - Base URL:
+#### 3 - Base URL:
 
 This option give your the opportunity to serve Bazarr in a sub-directory. Ex.: `http://127.0.0.1:6767/bazarr/` instead of the default `http://127.0.0.1:6767/`
 Meanly used when you use a reverse proxy, if you don't use a reverse proxy or don't know what it is leave this empty !!!

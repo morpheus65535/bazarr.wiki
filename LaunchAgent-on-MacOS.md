@@ -1,6 +1,4 @@
-# LaunchAgent on MacOS
 
-------
 
 As-is, the LaunchAgent expects bazarr to be cloned or installed at `/Applications/bazarr`. If this is counter to other documentation I recommend amending the file contents.
 
@@ -14,7 +12,7 @@ Logs are written to `/usr/local/var/log/bazarr.log`.
 
 Here's the file:
 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
@@ -37,3 +35,4 @@ Here's the file:
   </dict>
 </plist>
 ```
+

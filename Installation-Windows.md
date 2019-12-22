@@ -1,7 +1,3 @@
-# Installation - Windows
-
-------
-
 
 
 To install Bazarr on Windows 7 or greater, just use our automated installer: [Bazarr installer](https://github.com/bazarr/bazarr.github.io/releases/latest/download/bazarr.zip)

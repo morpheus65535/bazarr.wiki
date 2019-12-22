@@ -1,16 +1,14 @@
-## Wizzard - Subtitles (Subtitles settings)
 
-------
 
-### Subtitles options
+## Subtitles options
 
 ![image-20191221153726487](images/image-20191221153726487.png)
 
-#### Subtitle Folder:
+### Subtitle Folder:
 
 Choose the location where you want that your subtitles will be stored, `Alongside Media File` is the recommended value.
 
-##### Use Embendded Subtitles:
+## Use Embendded Subtitles:
 
 Use Embedded Subtitles in media files when determining missing ones.
 

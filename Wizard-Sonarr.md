@@ -1,6 +1,4 @@
-# Wizard - Sonarr
 
-------
 
 ![image-20191222161617957](images/image-20191222161617957.png)
 
@@ -9,7 +7,9 @@
 ### Settings validation:
 
 You have to click the "Test" button after filling in the other fields. You can't go further until the test is successful.
+
 ### Use Sonarr:
+
 Enable this to use Sonarr integration. Required if you want to get subtitles for your series.
 ### Hostname or IP address:
 Enter the hostname or the IP address of the computer running your Sonarr instance. **Be aware that when using Bazarr in docker, you cannot reach another container on the same Docker host using the loopback address (ex.: 127.0.0.1). Loopback address refer to the Bazarr Docker container, not the Docker host.**
