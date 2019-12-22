@@ -23,7 +23,7 @@
 **Configuration**
 * Wizard
   * [General](/morpheus65535/bazarr/wiki/Wizard-General)
-  * [Subliminal](/morpheus65535/bazarr/wiki/Wizard-Subliminal)
+  * [Subtitles](/morpheus65535/bazarr/wiki/Wizard-Subtitles)
   * [Sonarr](/morpheus65535/bazarr/wiki/Wizard-Sonarr)
   * [Radarr](/morpheus65535/bazarr/wiki/Wizard-Radarr)
 
@@ -31,12 +31,12 @@
   * [General](/morpheus65535/bazarr/wiki/Settings-General)
   * [Sonarr](/morpheus65535/bazarr/wiki/Settings-Sonarr)
   * [Radarr](/morpheus65535/bazarr/wiki/Settings-Radarr)
-  * [Subliminal](/morpheus65535/bazarr/wiki/Settings-Subliminal)
+  * [Subtitles](/morpheus65535/bazarr/wiki/Settings-Subtitles)
   * [Notifications](/morpheus65535/bazarr/wiki/Settings-Notifications)
 
 * FAQ's & More
 
-  -  [First time installation
+  *  [First time installation
    and configuration](/morpheus65535/bazarr/wiki/First-time-installation-configuration)
   
   

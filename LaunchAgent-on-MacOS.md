@@ -1,3 +1,7 @@
+# LaunchAgent on MacOS
+
+------
+
 As-is, the LaunchAgent expects bazarr to be cloned or installed at `/Applications/bazarr`. If this is counter to other documentation I recommend amending the file contents.
 
 You have to be running Python installed through Brew.

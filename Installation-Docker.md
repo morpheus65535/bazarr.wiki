@@ -1,3 +1,9 @@
+# Installation - Docker
+
+------
+
+
+
 >NOTE: I no longer support the official bazarr docker image.
 
 Feel free to use any of the following well maintained images, in no particular order:

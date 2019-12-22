@@ -1,4 +1,10 @@
-# Using Nginx and /bazarr/ base url:
+# Reverse Proxy - Nginx
+
+------
+
+
+
+### Using Nginx and /bazarr/ base url:
 
     location /bazarr/ {
             proxy_pass              http://127.0.0.1:6767/bazarr/;

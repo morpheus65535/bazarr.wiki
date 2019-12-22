@@ -1,8 +1,12 @@
-## Running from Source
+# Installation - Running from Source
 
-bazarr require Python 2.7.13 or greater (**version 3.x not supported**) and can be run from source. This will use *git* as updater, so make sure that it's installed.
+------
 
-Windows:
+
+
+bazarr require Python 2.7.13 or greater (**version 3.x not yet supported**) and can be run from source. This will use *git* as updater, so make sure that it's installed.
+
+### Windows:
 
 * Install [GIT](http://git-scm.com/)
 * Install Python 2.7.13 or greater (latest is good) from [this link](https://www.python.org/downloads/release/python-2716/) and make sure to check the box to have Python directory added to the system path variable.
@@ -13,11 +17,11 @@ Windows:
 * You can now start bazarr via `python bazarr.py` to start bazarr.
 * Open your browser and go to `http://localhost:6767/`
 
-OS X:
+### OS X:
 
 * See https://github.com/morpheus65535/bazarr/wiki/Installation-MacOS
 
-Linux:
+### Linux:
 
 * (Ubuntu / Debian) Install [GIT](http://git-scm.com/) with `apt-get install git-core python-pip`
 * (Fedora / CentOS) Install [GIT](http://git-scm.com/) with `yum install git python-pip`
