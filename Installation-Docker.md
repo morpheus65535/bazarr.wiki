@@ -18,7 +18,7 @@ Configuration files for Bazarr are stored in `/config`.
 Maintained by: [hotio](https://github.com/hotio)  
 Available tags: `latest` (=`stable`), `unstable` and `python3`  
 Versioned tags: `stable-0.8.3.4`, `unstable-8d9023af80974ff09fef3fb8b5f2c51a4923de1f` and `python3-8d9023af80974ff09fef3fb8b5f2c51a4923de1f`  
-Updates: `every 30 minutes and weekly update on friday`
+Updates: `every 30 minutes for apps and every hour for upstream image updates`
 
 Configuration files for Bazarr are stored in `/config/app`.
 
