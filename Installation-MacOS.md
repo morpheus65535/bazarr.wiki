@@ -1,6 +1,6 @@
 
 
-bazarr require Python 2.7.13 or greater (**system Python 2.7.10 or version 3.x not supported**) and can be run from source. This will use *git* as updater, so make sure that it's installed.
+bazarr require Python 3.6 or greater (**system Python 2.7.10 not supported**) and can be run from source. This will use *git* as updater, so make sure that it's installed.
 
 How To Install Bazarr on Mac OS 10.14 in Terminal
 
@@ -13,16 +13,16 @@ How To Install Bazarr on Mac OS 10.14 in Terminal
 3. Add Homebrew Directory To Path
 `export PATH="/usr/local/bin:/usr/local/sbin:$PATH"`
 
-4. Install Python 2.7
-`brew install python@2`
+4. Install Python 3.7
+`brew install python`
 
 5. Add Python 2.7 Directory to Path
-`export PATH="/usr/local/opt/python@2/libexec/bin:$PATH"`
+`export PATH="/usr/local/opt/python/libexec/bin:$PATH"`
 
 6. Install virtualenv
 `pip install virtualenv`
 
-7. Create A Python 2.7 Virtual Environment
+7. Create A Python 3.7 Virtual Environment
 `virtualenv -p /usr/local/bin/python venv`
 
 8. Activate The Virtual Environment
