@@ -6,13 +6,13 @@ Disclaimer: I don't know how rc.d works so the script is pretty crappy and doesn
 
 ## Installing Bazarr on FreeBSD
 
-* Install the required software `pkg update && pkg install git python27 py27-pip py27-libxml2 py27-libxslt py27-sqlite3`
+* Install the required software `pkg update && pkg install git python3 py3-pip py3-libxml2 py3-libxslt py3-sqlite3`
 * `cd /usr/local`
 * Clone the repository using `git clone https://github.com/morpheus65535/bazarr.git` (this will download the files to `/usr/local/bazarr`)
 * `cd bazarr`
 * Install Python requirements using `pip install -r requirements.txt`
     * If you get this error message: `pip: Command not found`, you can refer to [#642](https://github.com/morpheus65535/bazarr/issues/642).
-* Check if it works `python2.7 bazarr.py`. You should see `BAZARR is started and waiting for request on http://0.0.0.0:6767/`
+* Check if it works `python3 bazarr.py`. You should see `BAZARR is started and waiting for request on http://0.0.0.0:6767/`
 
 ## Starting on boot
 
@@ -30,7 +30,7 @@ Disclaimer: I don't know how rc.d works so the script is pretty crappy and doesn
 
 name="bazarr"
 rcvar="bazarr_enable"
-command="/usr/local/bin/python2.7 /usr/local/bazarr/bazarr.py"
+command="/usr/local/bin/python3 /usr/local/bazarr/bazarr.py"
 bazarr_user=root
 
 start_cmd="bazarr_start"
