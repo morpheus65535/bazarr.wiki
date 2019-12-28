@@ -57,11 +57,9 @@ Forced subtitle is the subtitle appearing on screen when the characters speak a 
 
 Values:
 
-- False: Disabled.
-- True: Search for only forced subtitles. (keep in mind that forced sub isn't available in many languages and hard to find).
-- Both: Search for normal subtitles and for forced subtitles. 
-
-Both: Search for normal subtitles and for forced subtitles. 
+- False: Search for normal subtitles.
+- True: Search for only forced subtitles. (keep in mind that forced subs aren't available in every languages and are some time hard to find).
+- Both: Search for normal subtitles and forced subtitles.
 
 ## Movies default settings
 

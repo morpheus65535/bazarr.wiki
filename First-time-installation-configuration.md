@@ -24,10 +24,10 @@ and click on the `Series Editor` and you will get a new screen.
 
 
 1. Select all.
-2. Choose your preferred language for your subs.
+2. Choose your preferred language for your subs (including forced and hearing-impaired settings).
 3. Click on `Save`.
 
-Then go back to your Series home screen and do the same for your Movies.
+Then go back to your Movies home screen and do the same for your Movies.
 If you've done it correctly you will get something that looks like the following screenshot with your preferred languages.
 
 

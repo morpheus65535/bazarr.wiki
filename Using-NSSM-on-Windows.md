@@ -6,8 +6,8 @@ Prior to doing those step, you first need to install Bazarr: https://github.com/
 2. Either place the downloaded NSSM binary in `C:\Windows\System32`, or add it to your `PATH`. This is to allow you to use NSSM from any location.
 3. Run `cmd` as an Administrator and use the command `nssm install bazarr`
 4. A GUI should pop up. Use the following configuration
-    * Path: Should be the location to your Python 2.7 executable. Example: `C:\Python27\python.exe`
-    * Startup Directory: Should be the location of your `Python27` folder. Example: `C:\Python27`
+    * Path: Should be the location to your Python 3.8 executable. Example: `C:\Python38\python.exe`
+    * Startup Directory: Should be the location of your `Python38` folder. Example: `C:\Python38`
     * Arguments: Should be the location of your `bazarr.py` file. Example: `C:\bazarr\bazarr.py`
         * Please note that running Bazarr from the `Program Files` or `Program Files (x86)` directories may cause issues.
 5. Under `Process Tab`, make sure to uncheck `Console Windows`.
