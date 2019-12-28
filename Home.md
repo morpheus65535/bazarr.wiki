@@ -1,4 +1,5 @@
-**Getting Started**
+###  Getting Started ###
+
 * Installation
   * [Windows](/morpheus65535/bazarr/wiki/Installation-Windows)
   * [Docker](/morpheus65535/bazarr/wiki/Installation-Docker)
@@ -19,7 +20,7 @@
 
 ---
 
-**Configuration**
+###  Configuration ###
 * Wizard
   * [General](/morpheus65535/bazarr/wiki/Wizard-General)
   * [Subtitles](/morpheus65535/bazarr/wiki/Wizard-Subtitles)
@@ -37,7 +38,7 @@
   *  [First time installation/configuration](/morpheus65535/bazarr/wiki/First-time-installation-configuration)
 ---
 
-**Usage**
+### Usage ###
 
 * Series
 * Movies
