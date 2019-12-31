@@ -36,6 +36,8 @@
 * FAQ's & More
 
   *  [First time installation/configuration](/morpheus65535/bazarr/wiki/First-time-installation-configuration)
+  *  [Performance Tuning](/morpheus65535/bazarr/wiki/FAQ-Performance-Tuning)
+
 ---
 
 ### Usage ###
