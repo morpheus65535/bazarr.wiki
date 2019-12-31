@@ -37,7 +37,7 @@
 
   *  [First time installation/configuration](/morpheus65535/bazarr/wiki/First-time-installation-configuration)
   *  [Performance Tuning](/morpheus65535/bazarr/wiki/FAQ-Performance-Tuning)
-  *  [DB/Log Location](/morpheus65535/bazarr/wiki/FAQ-Log_Location)
+  *  [DB/Log Location](/morpheus65535/bazarr/wiki/FAQ-Log-Location)
 
 ---
 
