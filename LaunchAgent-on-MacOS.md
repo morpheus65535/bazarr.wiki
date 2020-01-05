@@ -21,7 +21,7 @@ Here's the file:
     <string>com.github.morpheus65535.bazarr</string>
     <key>ProgramArguments</key>
     <array>
-      <string>/usr/local/bin/python</string>
+      <string>/usr/local/bin/python3</string>
       <string>/Applications/bazarr/bazarr.py</string>
     </array>
     <key>RunAtLoad</key>
