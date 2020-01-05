@@ -1,8 +1,8 @@
-<!-- TOC -->autoauto- [1. FAQ & Common Problems](#1-faq--common-problems)auto    - [1.1. Where can I find the logs or database](#11-where-can-i-find-the-logs-or-database)auto    - [1.2. This path doesn't seems to be valid](#12-this-path-doesnt-seems-to-be-valid)auto    - [1.3. Why (or) do I need the Anti-Captcha](#13-why-or-do-i-need-the-anti-captcha)auto    - [1.4. Why doesn't it find any subtitles](#14-why-doesnt-it-find-any-subtitles)autoauto<!-- /TOC -->
-
-# 1. FAQ & Common Problems
-
-## 1.1. Where can I find the logs or database
+<a id="markdown-faq--common-problems" name="faq--common-problems"></a>
+# FAQ & Common Problems
+<!-- TOC -->autoauto- [FAQ & Common Problems](#faq--common-problems)auto    - [Where can I find the logs or database](#where-can-i-find-the-logs-or-database)auto    - [This path doesn't seems to be valid](#this-path-doesnt-seems-to-be-valid)auto    - [Why (or) do I need the Anti-Captcha](#why-or-do-i-need-the-anti-captcha)auto    - [Why doesn't it find any subtitles](#why-doesnt-it-find-any-subtitles)autoauto<!-- /TOC -->
+<a id="markdown-where-can-i-find-the-logs-or-database" name="where-can-i-find-the-logs-or-database"></a>
+## Where can I find the logs or database
 
 >You can find the location for your database and logfile in the following location depending where and how you installed it.
 **Windows Installation:**
@@ -16,7 +16,8 @@
 
 ------
 
-## 1.2. This path doesn't seems to be valid
+<a id="markdown-this-path-doesnt-seems-to-be-valid" name="this-path-doesnt-seems-to-be-valid"></a>
+## This path doesn't seems to be valid
 
 >If you're getting a error that looks like this:
 >
@@ -32,7 +33,8 @@
 
 ------
 
-## 1.3. Why (or) do I need the Anti-Captcha
+<a id="markdown-why-or-do-i-need-the-anti-captcha" name="why-or-do-i-need-the-anti-captcha"></a>
+## Why (or) do I need the Anti-Captcha
 
 >***Some providers require a Anti-Captcha when using their API.***
 >
@@ -43,7 +45,8 @@
 
 ------
 
-## 1.4. Why doesn't it find any subtitles
+<a id="markdown-why-doesnt-it-find-any-subtitles" name="why-doesnt-it-find-any-subtitles"></a>
+## Why doesn't it find any subtitles
 
 > Please check if you've done the following settings.
 > [First time installation configuration](/morpheus65535/bazarr/wiki/First-time-installation-configuration)
