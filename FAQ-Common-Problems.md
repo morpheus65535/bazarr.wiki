@@ -1,8 +1,8 @@
 - [FAQ & Common Problems](#faq---common-problems)
-    + [Where can I find the logs or database ?](#where-can-i-find-the-logs-or-database--)
+    + [Where can I find the logs or database ?](#where-can-i-find-the-logs-or-database)
     + [This path doesn't seems to be valid.](#this-path-doesn-t-seems-to-be-valid)
-    + [Why (or) do I need the Anti-Captcha ?](#why--or--do-i-need-the-anti-captcha--)
-    + [Why doesn't it find any subtitles ?](#why-doesn-t-it-find-any-subtitles--)
+    + [Why (or) do I need the Anti-Captcha ?](#why--or--do-i-need-the-anti-captcha)
+    + [Why doesn't it find any subtitles ?](#why-doesn-t-it-find-any-subtitles)
 
 
 
