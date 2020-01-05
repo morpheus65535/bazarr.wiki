@@ -1,5 +1,3 @@
-<a id="markdown-faq--common-problems" name="faq--common-problems"></a>
-# FAQ & Common Problems
 <!-- TOC -->autoauto- [FAQ & Common Problems](#faq--common-problems)auto    - [Where can I find the logs or database](#where-can-i-find-the-logs-or-database)auto    - [This path doesn't seems to be valid](#this-path-doesnt-seems-to-be-valid)auto    - [Why (or) do I need the Anti-Captcha](#why-or-do-i-need-the-anti-captcha)auto    - [Why doesn't it find any subtitles](#why-doesnt-it-find-any-subtitles)autoauto<!-- /TOC -->
 <a id="markdown-where-can-i-find-the-logs-or-database" name="where-can-i-find-the-logs-or-database"></a>
 ## Where can I find the logs or database
