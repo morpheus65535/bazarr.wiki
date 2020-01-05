@@ -4,6 +4,8 @@
     + [Why (or) do I need the Anti-Captcha ?](#why--or--do-i-need-the-anti-captcha--)
     + [Why doesn't it find any subtitles ?](#why-doesn-t-it-find-any-subtitles--)
 
+
+
 ## FAQ & Common Problems
 
 #### Where can I find the logs or database ?
