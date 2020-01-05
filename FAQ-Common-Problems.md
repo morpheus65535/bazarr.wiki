@@ -34,8 +34,6 @@
 >You need to change the account used for Bazarr service in `services.msc` console.
 >
 >**You're using a mapped network drive (not a UNC path).**
->Change your paths to UNC paths (\\server\share)
->
 >Change your paths to UNC paths (`\\server\share`)
 
 ------
