@@ -1,4 +1,10 @@
-<!-- toc -->
+- [FAQ & Common Problems](#faq---common-problems)
+    + [Where can I find the logs or database ?](#where-can-i-find-the-logs-or-database--)
+    + [This path doesn't seems to be valid.](#this-path-doesn-t-seems-to-be-valid)
+    + [Why (or) do I need the Anti-Captcha ?](#why--or--do-i-need-the-anti-captcha--)
+    + [Why doesn't it find any subtitles ?](#why-doesn-t-it-find-any-subtitles--)
+
+
 
 ## FAQ & Common Problems
 
@@ -20,7 +26,7 @@
 
 >If you're getting a error that looks like this:
 >
->![image-20200105135017133](C:\Users\AWS1971\AppData\Roaming\Typora\typora-user-images\image-20200105135017133.png)
+>![](images/image-20200105165745844.png)
 >
 >This can be for various reasons, but the most common is,  Bazarr is running as a service, which causes one of two things:
 >
