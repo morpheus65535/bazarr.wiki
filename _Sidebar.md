@@ -35,7 +35,7 @@
   * [Notifications](/morpheus65535/bazarr/wiki/Settings-Notifications)
 
 * FAQ's & More
-
+  * [FAQ-Common-Problems](/morpheus65535/bazarr/wiki/FAQ-Common-Problems)
   *  [First time installation
    and configuration](/morpheus65535/bazarr/wiki/First-time-installation-configuration)
   *  [Performance Tuning](/morpheus65535/bazarr/wiki/FAQ-Performance-Tuning)

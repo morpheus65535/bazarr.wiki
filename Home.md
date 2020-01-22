@@ -33,11 +33,12 @@
   * [Radarr](/morpheus65535/bazarr/wiki/Settings-Radarr)
   * [Subtitles](/morpheus65535/bazarr/wiki/Settings-Subtitles)
   * [Notifications](/morpheus65535/bazarr/wiki/Settings-Notifications)
+  
 * FAQ's & More
-
-  *  [First time installation/configuration](/morpheus65535/bazarr/wiki/First-time-installation-configuration)
-  *  [Performance Tuning](/morpheus65535/bazarr/wiki/FAQ-Performance-Tuning)
-  *  [DB/Log Location](/morpheus65535/bazarr/wiki/FAQ-Log-Location)
+  * [FAQ-Common-Problems](/morpheus65535/bazarr/wiki/FAQ-Common-Problems)
+  * [First time installation/configuration](/morpheus65535/bazarr/wiki/First-time-installation-configuration)
+  * [Performance Tuning](/morpheus65535/bazarr/wiki/FAQ-Performance-Tuning)
+  * [DB/Log Location](/morpheus65535/bazarr/wiki/FAQ-Log-Location)
 
 ---
 
