@@ -6,8 +6,8 @@ Disclaimer: I don't know how rc.d works so the script is pretty crappy and doesn
 
 ## Installing Bazarr on FreeBSD
 
-* Install the required software `pkg update && pkg install git python3 py3-pip py3-libxml2 py3-libxslt py3-sqlite3`
-* `cd /usr/local`
+* Install the required software `pkg update && pkg install git python3 py37-pip py37-libxml2 py37-libxslt py37-sqlite3`
+* `cd /usr/local/share`
 * Clone the repository using `git clone https://github.com/morpheus65535/bazarr.git` (this will download the files to `/usr/local/bazarr`)
 * `cd bazarr`
 * Install Python requirements using `pip install -r requirements.txt`
@@ -16,31 +16,55 @@ Disclaimer: I don't know how rc.d works so the script is pretty crappy and doesn
 
 ## Starting on boot
 
+* A user need to be created for Bazarr to run as a daemon, the script is written for a user called bazarr but this can be changed by modifying `bazarr_user="bazarr"` in /etc/rc.conf
+* Change permission on Bazarr directory by running the following command: `chown -W bazarr_user /usr/local/share/bazarr` where bazarr_user is the user you've created.
+
 * `nano /usr/local/etc/rc.d/bazarr`
 * Enter this: 
 ```
 #!/bin/sh
-
-#
 # PROVIDE: bazarr
-# REQUIRE: networking
-# KEYWORD:
+# REQUIRE: LOGIN
+# KEYWORD: shutdown
+
+# Add the following lines to /etc/rc.conf to enable bazarr:
+# bazarr_enable="YES"
+# Optionally add:
+# Note: The bazarr_user must be unique as the stop_postcmd kills the other running process
+# bazarr_user="bazarr"
 
 . /etc/rc.subr
 
 name="bazarr"
-rcvar="bazarr_enable"
-command="/usr/local/bin/python3 /usr/local/bazarr/bazarr.py"
-bazarr_user=root
-
-start_cmd="bazarr_start"
-
-bazarr_start(){
-        /usr/sbin/daemon -r -f -u $bazarr_user $command
-}
+rcvar=bazarr_enable
 
 load_rc_config $name
-: ${bazarr_enable:=no}
+
+: ${bazarr_enable="NO"}
+: ${bazarr_user:="bazarr"}
+: ${bazarr_data_dir:="/usr/local/bazarr}
+
+pidfile="/usr/local/bazarr/bazarr.pid"
+procname="/usr/local/bin/python3"
+command="/usr/sbin/daemon"
+command_args="-f -p ${pidfile} ${procname} /usr/local/share/bazarr/bazarr.py"
+
+start_precmd=bazarr_precmd
+stop_postcmd=bazarr_postcmd
+
+bazarr_precmd()
+{
+	export XDG_CONFIG_HOME=${bazarr_data_dir}
+
+	if [ ! -d ${bazarr_data_dir} ]; then
+		install -d -o ${bazarr_user} ${bazarr_data_dir}
+	fi
+}
+
+bazarr_postcmd()
+{
+	killall -u ${bazarr_user}
+}
 
 run_rc_command "$1"
 ```

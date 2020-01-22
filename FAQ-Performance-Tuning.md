@@ -28,7 +28,7 @@ Disable Scan for embedded Subtitles.
 
 ![image-20191231164912261](images/image-20191231164912261.png)
 
-Adaptive searching should be (Always) enabled when you got many missing subtitles.
+This setting reduce the searching frequency of specific media file after some time. This prevent searching every x hours for a subtitles that may not exist at all for now. Adaptive searching should be (Always) enabled when you got many missing subtitles.
 
 
 ## Disable Search Enabled Providers Simultaneously.
