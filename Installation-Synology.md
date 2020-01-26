@@ -149,7 +149,9 @@ linuxserver/bazarr
 
 For his Wiki/Guide I used the following sources being that I don't have a Synology myself.
 
-[Dr_Frankenstein's Tech Stuff](https://drfrankenstein.co.uk/2017/03/28/setting-up-radarr-in-docker-on-a-synology-nas/) 
+[Dr_Frankenstein's Tech Stuff](https://drfrankenstein.co.uk/2017/03/28/setting-up-radarr-in-docker-on-a-synology-nas/)
+
 [NAS Guides](https://nasguides.wordpress.com/)
+
 Help of some Synology users on the [Discord Server](https://discord.gg/MH2e2eb).
 
