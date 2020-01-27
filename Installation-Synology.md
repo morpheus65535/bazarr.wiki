@@ -23,7 +23,7 @@ Just press `OK` or `ACCEPT`
 
 Enter the login information of your main Synology user account.
 
-[![img](images/putty02-300x187.png)](https://drfrankenstein.co.uk/wp-content/uploads/2016/08/putty02.png)
+![](images/image-20200127170839957.png)
 
 Once logged in type `id`.
 This will show your UID (aka PUID).
@@ -152,6 +152,8 @@ For his Wiki/Guide I used the following sources being that I don't have a Synolo
 [Dr_Frankenstein's Tech Stuff](https://drfrankenstein.co.uk/2017/03/28/setting-up-radarr-in-docker-on-a-synology-nas/)
 
 [NAS Guides](https://nasguides.wordpress.com/)
+
+[DSM 6.2 Online Demo](https://demo.synology.com/en-global/dsm)
 
 Help of some Synology users on the [Discord Server](https://discord.gg/MH2e2eb).
 

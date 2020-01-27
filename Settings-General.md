@@ -84,6 +84,7 @@ The common part of both path can be discarded and you should use those values:
 * Path for Bazarr: `\\nas\tv\`
 
 ## Path Mappings for movies:
+
 ![image-20191221151339958](images/image-20191221151339958.png)
 
 Same as previous one but for Radarr vs Bazarr.
