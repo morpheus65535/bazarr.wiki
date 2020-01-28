@@ -6,7 +6,7 @@ Disclaimer: I don't know how rc.d works so the script is pretty crappy and doesn
 
 ## Installing Bazarr on FreeBSD
 
-* Install the required software `pkg update && pkg install git python3 py37-pip py37-libxml2 py37-libxslt py37-sqlite3`
+* Install the required software `pkg update && pkg install git python3 py37-pip py37-libxml2 libxslt py37-sqlite3`
 * `cd /usr/local/share`
 * Clone the repository using `git clone https://github.com/morpheus65535/bazarr.git` (this will download the files to `/usr/local/bazarr`)
 * `cd bazarr`
