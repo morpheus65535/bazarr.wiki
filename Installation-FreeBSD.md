@@ -55,6 +55,7 @@ stop_postcmd=bazarr_postcmd
 bazarr_precmd()
 {
 	export XDG_CONFIG_HOME=${bazarr_data_dir}
+        export GIT_PYTHON_REFRESH=quiet
 
 	if [ ! -d ${bazarr_data_dir} ]; then
 		install -d -o ${bazarr_user} ${bazarr_data_dir}
