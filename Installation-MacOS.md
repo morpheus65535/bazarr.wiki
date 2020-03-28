@@ -29,7 +29,7 @@ How To Install Bazarr on Mac OS 10.14 in Terminal
 `source venv/bin/activate`
 
 9. Change Directory To Applications
-`cd Applications`
+`cd /Applications`
 
 10. Get Bazarr
 `git clone https://github.com/morpheus65535/bazarr.git`
