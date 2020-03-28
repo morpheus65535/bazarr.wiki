@@ -42,12 +42,12 @@ load_rc_config $name
 
 : ${bazarr_enable="NO"}
 : ${bazarr_user:="bazarr"}
-: ${bazarr_data_dir:="/usr/local/bazarr}
+: ${bazarr_data_dir:="/usr/local/bazarr"}
 
 pidfile="/usr/local/bazarr/bazarr.pid"
 procname="/usr/local/bin/python3"
 command="/usr/sbin/daemon"
-command_args="-f -p ${pidfile} ${procname} /usr/local/share/bazarr/bazarr.py"
+command_args="-f -p ${pidfile} ${procname} /usr/local/bazarr/bazarr.py"
 
 start_precmd=bazarr_precmd
 stop_postcmd=bazarr_postcmd
