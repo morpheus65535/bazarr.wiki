@@ -10,5 +10,5 @@ Bazarr settings, logs and db are stored in `C:\ProgramData\Bazarr`.
 
 The start menu shortcut (that's opening the web UI) won't work anymore if you change Bazarr listening port or IP address.
 
-Bazarr installed trough this installer won't update from any other branch than master. If you've hard coded something else in `config.ini`, you must change it back to `master`.
+Bazarr installed through this installer won't update from any other branch than master. If you've hard coded something else in `config.ini`, you must change it back to `master`.
 
