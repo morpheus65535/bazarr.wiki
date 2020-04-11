@@ -2,6 +2,8 @@
 - [This path doesn't seems to be valid.](#this-path-doesnt-seems-to-be-valid)
 - [Why (or) do I need the Anti-Captcha?](#why-or-do-i-need-the-anti-captcha)
 - [Why doesn't it find any subtitles?](#why-doesnt-it-find-any-subtitles)
+- [How do I enable the debug log?](#how-do-i-enable-the-debug-log)
+
 
 ## Where can I find the logs or database? ##
 
@@ -56,3 +58,8 @@
 > [First time installation configuration](/morpheus65535/bazarr/wiki/First-time-installation-configuration)
 
 ------
+
+## How do I enable the debug log? ##
+
+> Settings => General
+> ![](images/image-20200411192039147.png)
