@@ -14,11 +14,11 @@ Configuration files for Bazarr are stored in `/config`.
 ## [hotio/bazarr](https://hub.docker.com/r/hotio/bazarr)
 
 Maintained by: [hotio](https://github.com/hotio)  
-Available tags: `latest` (=`stable`), `unstable` and `subsync`  
-Versioned tags: `stable-0.8.3.4`, `unstable-8d9023af80974ff09fef3fb8b5f2c51a4923de1f` and `subsync-0.8.4.3`  
+Available tags: `latest` (=`stable`), `unstable`, `stable-subsync` and `unstable-subsync`  
+Versioned tags: `stable-0.8.3.4`, `unstable-8d9023af80974ff09fef3fb8b5f2c51a4923de1f`, `stable-subsync-0.8.4.3` and `unstable-subsync-cd2538656735a3ebc8357bbba33ab47128ff9ce2`  
 Updates: `every 30 minutes for apps and every hour for upstream image updates`
 
-Configuration files for Bazarr are stored in `/config/app`. When using the tag `subsync`, the [subsync](https://github.com/sc0ty/subsync) related files will be stored in `/config/subsync`. Use the post-processing command below to execute subsync on subtitle download.
+Configuration files for Bazarr are stored in `/config/app`. When using the tags `stable-subsync` or `unstable-subsync`, the [subsync](https://github.com/sc0ty/subsync) related files will be stored in `/config/subsync`. Use the post-processing command below to execute subsync on subtitle download.
 
 ```shell
 subsync --cli sync --sub-lang '{{subtitles_language_code3}}' --ref-lang '{{episode_language_code3}}' --sub '{{subtitles}}' --ref '{{episode}}' --out '{{subtitles}}' --overwrite
