@@ -1,6 +1,4 @@
-
-
-You CANNOT store your config directory over an NFS share as it is unsupported by SQLITE. You'll face locked database error.
+You CANNOT store your config directory over an NFS share as it is unsupported by SQLITE. You'll face a locked database error.
 
 Feel free to use any of the following well maintained images, in no particular order:
 
@@ -16,10 +14,14 @@ Configuration files for Bazarr are stored in `/config`.
 ## [hotio/bazarr](https://hub.docker.com/r/hotio/bazarr)
 
 Maintained by: [hotio](https://github.com/hotio)  
-Available tags: `latest` (=`stable`), `unstable`  
-Versioned tags: `stable-0.8.3.4`, `unstable-8d9023af80974ff09fef3fb8b5f2c51a4923de1f`   
+Available tags: `latest` (=`stable`), `unstable` and `subsync`  
+Versioned tags: `stable-0.8.3.4`, `unstable-8d9023af80974ff09fef3fb8b5f2c51a4923de1f` and `subsync-0.8.4.3`  
 Updates: `every 30 minutes for apps and every hour for upstream image updates`
 
-Configuration files for Bazarr are stored in `/config/app`.
+Configuration files for Bazarr are stored in `/config/app`. When using the tag `subsync`, the [subsync](https://github.com/sc0ty/subsync) related files will be stored in `/config/subsync`. Use the post-processing command below to execute subsync on subtitle download.
 
->For more info on how to configure their images, info about their used tags and their correlation to bazarr branches, visit their respective Docker Hub pages.
+```shell
+subsync --cli sync --sub-lang '{{subtitles_language_code3}}' --ref-lang '{{episode_language_code3}}' --sub '{{subtitles}}' --ref '{{episode}}' --out '{{subtitles}}' --overwrite
+```
+
+>For more info on how to configure the images, info about their used tags and their correlation to bazarr branches, visit their respective Docker Hub pages.
