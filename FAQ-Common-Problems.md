@@ -1,8 +1,10 @@
+- [How to report a problem?](#how-to-report-a-problem)
+- [How do I enable the debug log?](#how-do-i-enable-the-debug-log)
 - [Where can I find the logs or database?](#where-can-i-find-the-logs-or-database)
 - [This path doesn't seems to be valid.](#this-path-doesnt-seems-to-be-valid)
 - [Why (or) do I need the Anti-Captcha?](#why-or-do-i-need-the-anti-captcha)
 - [Why doesn't it find any subtitles?](#why-doesnt-it-find-any-subtitles)
-- [How do I enable the debug log?](#how-do-i-enable-the-debug-log)
+
 
 
 ## Where can I find the logs or database? ##
@@ -39,9 +41,9 @@
 >
 >**Your docker/containers volume paths don't match with Sonarr/Radarr**
 >make sure Bazarr uses the identical volume paths as Sonarr and Radarr.
->
 
 ------
+
 ## Why (or) do I need the Anti-Captcha? ##
 
 >***Some providers require a Anti-Captcha when using their API.***
@@ -52,6 +54,7 @@
 >We recommend [Anti-Captcha.com](https://anti-captcha.com/).
 
 ------
+
 ## Why doesn't it find any subtitles? ##
 
 > Please check if you've done the following settings.
@@ -63,3 +66,16 @@
 
 > Settings => General
 > ![](images/image-20200411192039147.png)
+
+------
+
+## How to report a problem? ##
+
+>1. Start with enabling the debug log.
+>2. Clear your logs and then try again to replicate your issue.
+>3. Paste your logs on one of the following site.
+>   - https://gist.github.com/
+>   - https://hastebin.com/
+>   - https://pastebin.com/
+>4. Provide a full description on [Discord](https://discord.gg/MH2e2eb) or [Github](https://github.com/morpheus65535/bazarr/issues/new?template=bug_report.md) with a link to the debug log.
+
