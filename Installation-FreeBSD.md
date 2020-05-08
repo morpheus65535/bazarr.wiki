@@ -1,6 +1,6 @@
 
 
-Instruction as provided by @Derkades:
+Instruction as provided by @Derkades: and fixes by @sindreruud
 
 Disclaimer: I don't know how rc.d works so the script is pretty crappy and doesn't have start/stop/status functionality. It only starts the program on startup, which was enough for me.
 
