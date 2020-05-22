@@ -16,7 +16,7 @@ How To Install Bazarr on Mac OS 10.14 in Terminal
 4. Install Python 3.7
 `brew install python`
 
-5. Add Python 2.7 Directory to Path
+5. Add Python 3.7 Directory to Path
 `export PATH="/usr/local/opt/python/libexec/bin:$PATH"`
 
 6. Install virtualenv
