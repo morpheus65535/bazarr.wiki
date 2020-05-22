@@ -1,6 +1,6 @@
 
 
-bazarr require Python 3.6 or greater (**system Python 2.7.10 not supported**) and can be run from source. This will use *git* as updater, so make sure that it's installed.
+bazarr require Python 3.7 or greater (**system Python 2.7.10 not supported**) and can be run from source. This will use *git* as updater, so make sure that it's installed.
 
 How To Install Bazarr on Mac OS 10.14 in Terminal
 
