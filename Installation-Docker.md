@@ -14,14 +14,15 @@ Configuration files for Bazarr are stored in `/config`.
 ## [hotio/bazarr](https://hub.docker.com/r/hotio/bazarr)
 
 Maintained by: [hotio](https://github.com/hotio)  
-Available tags: `latest` (=`stable`), `unstable`, `stable-subsync` and `unstable-subsync`  
-Versioned tags: `stable-0.8.3.4`, `unstable-8d9023af80974ff09fef3fb8b5f2c51a4923de1f`, `stable-subsync-0.8.4.3` and `unstable-subsync-cd2538656735a3ebc8357bbba33ab47128ff9ce2`  
+Available tags: `latest` (=`stable`), `unstable`, `stable-ffsubsync` and `unstable-ffsubsync`  
+Versioned tags: `stable-0.8.3.4`, `unstable-8d9023af80974ff09fef3fb8b5f2c51a4923de1f`, `stable-ffsubsync-0.8.4.4` and `unstable-ffsubsync-cd2538656735a3ebc8357bbba33ab47128ff9ce2`  
 Updates: `every 30 minutes for apps and every hour for upstream image updates`
 
-Configuration files for Bazarr are stored in `/config/app`. When using the tags `stable-subsync` or `unstable-subsync`, the [subsync](https://github.com/sc0ty/subsync) related files will be stored in `/config/subsync`. Use the post-processing command below to execute subsync on subtitle download.
+Configuration files for Bazarr are stored in `/config/app`. 
+The tags `stable-ffsubsync` and `unstable-ffsubsync` come bundled with [ffsubsync](https://github.com/smacke/ffsubsync). Add the below post-processing command to your Bazarr settings to execute `ffsubsync` on subtitle download, adjust for your own personal needs according the subsync docs.
 
 ```shell
-subsync --cli sync --sub "{{subtitles}}" --ref "{{episode}}" --out "{{subtitles}}" --overwrite
+ffsubsync "{{episode}}" -i "{{subtitles}}" -o "{{subtitles}}" >>/config/ffsubsync.log 2>&1
 ```
 
 >For more info on how to configure the images, info about their used tags and their correlation to bazarr branches, visit their respective Docker Hub pages.
