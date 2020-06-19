@@ -76,6 +76,7 @@ Enable this option to synchronize movies from Radarr.
 >**(for example if you run Sonarr on a different device then Bazarr or have a Synology and mix packages with dockers.)**
 >
 >![animated-exclamation-mark-image-0006](images/animated-exclamation-mark-image-0006.gif)**IF YOU GOT THE SAME VALUES ON BOTH SIDES THEN YOU DON'T NEED IT !!!**
+>
 >**IT SHOULD ALSO BE REMOVED OR ELSE YOU WILL GET A ERROR.![animated-exclamation-mark-image-0006](images/animated-exclamation-mark-image-0006.gif)**
 
 Examples:
