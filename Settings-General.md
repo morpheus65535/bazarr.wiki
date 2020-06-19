@@ -73,7 +73,10 @@ Enable this option to synchronize movies from Radarr.
 ![](images/image-20191221151155713.png)
 
 >**You should only use this section if Sonarr and Bazarr use a different path to access the same episode file (.mkv).**
-**(for example if you run Sonarr on a different device then Bazarr or have a Synology and mix packages with dockers.)**
+>**(for example if you run Sonarr on a different device then Bazarr or have a Synology and mix packages with dockers.)**
+>
+>![animated-exclamation-mark-image-0006](images/animated-exclamation-mark-image-0006.gif)**IF YOU GOT THE SAME VALUES ON BOTH SIDES THEN YOU DON'T NEED IT !!!**
+>**IT SHOULD ALSO BE REMOVED OR ELSE YOU WILL GET A ERROR.![animated-exclamation-mark-image-0006](images/animated-exclamation-mark-image-0006.gif)**
 
 Examples:
 * Sonarr path to an episode: `/media/tv_shows/seriesX/seasonX/episodeX.mkv`
