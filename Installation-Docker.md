@@ -1,4 +1,4 @@
-You CANNOT store your config directory over an NFS share as it is unsupported by SQLITE. You'll face a locked database error.
+You **CANNOT** store your config directory over an NFS share as it is unsupported by SQLITE. You'll face a locked database error.
 
 Feel free to use any of the following well maintained images, in no particular order:
 
