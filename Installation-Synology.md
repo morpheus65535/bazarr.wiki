@@ -155,5 +155,5 @@ For his Wiki/Guide I used the following sources being that I don't have a Synolo
 
 [DSM 6.2 Online Demo](https://demo.synology.com/en-global/dsm)
 
-Help of some Synology users on the [Discord Server](https://discord.gg/MH2e2eb).
+Help from some Synology users on the [Discord Server](https://discord.gg/MH2e2eb).
 
