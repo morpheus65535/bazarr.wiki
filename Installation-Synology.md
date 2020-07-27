@@ -1,14 +1,15 @@
->For now it's only possible to run Bazarr when you are able to run dockers on your Synology.
->We will try to explain the basics how to setup Bazarr on Synology with dockers.
+>For now it's only possible to run Bazarr when you are able to run Docker on your Synology.
+>We will try to explain the basics how to setup Bazarr on Synology with Docker.
 
 **NOTE:**
 
->Depending if you're smart and decide switch everything to dockers then you're done after this guide.
->If you decide to mix packages with dockers you will need to mess with [Path Mappings](/morpheus65535/bazarr/wiki/Settings-General#path-mappings-for-shows).
+>Depending if you're smart and decide switch everything to Docker then you're done after this guide.
+>If you decide to mix packages with docker you will need to mess with [Path Mappings](/Settings#path-mappings-for-shows).
 
 
 
-## PUID and PGID
+### PUID and PGID
+
 In order for the Docker container to access the shares on the Synology,
 we need to give it the same permissions as your main user who has access to those shares.
 For this we need to figure out the PUID and the PGID of the user having access to your shares.
@@ -17,7 +18,8 @@ You will need to SSH into your Synology.
 If you didn't already enable it you need to do that first
 ![](images/image-20200126134857716.png)
 
-Then use a program like Putty or something and put in your ip of your Synology and select SSH.
+Then use a program like Putty and SSH to your Synology.
+
 Login if you get a popup asking if you want to trust the key,
 Just press `OK` or `ACCEPT`
 
@@ -33,18 +35,18 @@ Remember these values for later use.
 
 >(*yes we know it's not recommended to use the admin account but if you already know this then you wouldn't need to read this*) ;)
 
-## Now you got 2 options to install Bazarr.
-1. [Install Bazarr with the GUI in the Synology interface (Takes longer)](/morpheus65535/bazarr/wiki/Installation-Synology#install-bazarr-with-the-gui-in-the-synology-interface-takes-longer)
-2. [Install Bazarr using SSH](/morpheus65535/bazarr/wiki/Installation-Synology#install-bazarr-using-ssh) 
+### Now you got 2 options to install Bazarr.
+1. [Install Bazarr with the GUI in the Synology interface (Takes longer)](#install-bazarr-with-the-gui-in-the-synology-interface-takes-longer)
+2. [Install Bazarr using SSH](#install-bazarr-using-ssh) 
 
 ------
 
-### Install Bazarr with the GUI in the Synology interface (Takes longer)
+#### Install Bazarr with the GUI in the Synology interface (Takes longer)
 Install(if you didn't do that already) and open docker.
 
 ![](images/image-20200126135742435.png)
 
-Select `Registery` and type `bazarr` in the search bar.
+Select `Registry` and type `bazarr` in the search bar.
 We recommend to use one of the following 2 images.
 `linuxserver/bazarr` or `hotio/bazarr`.
 For this example I will use the `hotio/bazarr`.
@@ -62,42 +64,42 @@ Then on the left select `Image` and wait till it's loaded you can see when it's 
 
 Then double click on the created image.
 
-#### General Settings
+##### General Settings
 ![](images/image-20200126141004392.png)
 
-1. Give it a decent container name if you want.
+1. Give the  container a friendly name (e.g. `bazarr`).
 2. Enable this (not sure if it's needed but you can test that later yourself)
 3. Then select `Advanced Setttings`
 
-#### Advanced Settings
+##### Advanced Settings
 ![](images/image-20200126141208906.png)
 
-Select Enable auto-start if you want that Bazarr auto starts.
+Select `Enable auto-restart` if you want Bazarr to autostarts.
 
-##### Advanced Settings - Volume
+###### Advanced Settings - Volume
 ![](images/image-20200126142312749.png)
 
 Click on `Add Folder`
 
 ![](images/image-20200126143233044.png)
 
-Create a folder `config` and create in that folder a folder called `bazarr`.
+Create a folder named `config` and create in that folder a folder called `bazarr`.
 This will be used for the database, config and log files.
 
 ![](images/image-20200126143412392.png)
 
 Also add your `tv` and your `movies` folder locations.
 
-##### Advanced Settings - Port Settings
+###### Advanced Settings - Port Settings
 ![](images/image-20200126143706699.png)
 
 Change the `local port` from `automatic` to the official port `6767`.
 
-##### Advanced Settings - Environment.
+###### Advanced Settings - Environment.
 ![](images/image-20200126143849817.png)
 
 Now we need to add the `PUID` and `PGID` that we wrote down earlier.
-if you don't have the `PUID` and `PGID` option as variable then add it your self.
+If you don't have the `PUID` and `PGID` option as variable then add it yourself.
 
 Then click `Apply` and `Next`.
 
@@ -111,23 +113,23 @@ Select on the left `Container` and you can see if it's running.
 
 Now you can access the Bazarr docker container by typing in your browser
 http://your_synology_ip_or_your_synology_hostname:6767
-Then you will be presented with a [first time wizard](/morpheus65535/bazarr/wiki/Wizard-General).
+and then follow the [[Setup-Guide]].
 
 ------
 
-### Install Bazarr using SSH
+#### Install Bazarr using SSH
 
-First create a `config` folder in your `docker`  folder and create also a `bazarr` folder in it.
-then you ssh in to your Synology and you type one of the the following depending which image you want to use.
+First create a `config` folder in your `docker`  folder and create a `bazarr` folder in it.
+Then you ssh into your Synology and you type one of the the following depending which image you want to use.
 
-##### Stable build:
+###### Stable build:
 hotio/bazarr
 >`sudo docker run -d --name Bazarr -v /volume1/docker/config/bazarr:/config -v /volume1/video/tv:/tv -v /volume1/video/movies:/movies -e PUID=1026 -e PGID=101 -p 6767:6767 hotio/bazarr:latest`
 
 linuxserver/bazarr
 >`sudo docker run -d --name Bazarr -v /volume1/docker/config/bazarr:/config -v /volume1/video/tv:/tv -v /volume1/video/movies:/movies -e PUID=1026 -e PGID=101 -p 6767:6767 linuxserver/bazarr:latest`
 
-##### Development build:
+###### Development build:
 hotio/bazarr
 >`sudo docker run -d --name Bazarr -v /volume1/docker/config/bazarr:/config -v /volume1/video/tv:/tv -v /volume1/video/movies:/movies -e PUID=1026 -e PGID=101 -p 6767:6767 hotio/bazarr:unstable`
 

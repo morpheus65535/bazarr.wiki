@@ -1,6 +1,6 @@
 
 
-After you installed everything it's best to check all your settings,
+After you've installed everything it's best to check all of your settings,
 
 Bazarr only searches for subs for Episodes and Movies that are added after the install.
 So you will need to set the preferred languages for your existing Shows and Movies.
@@ -11,7 +11,7 @@ Go to your Series home screen in Bazarr.
 
 
 
-![](images/image-20191215134442642.png)
+![image-20200723182300527](images/image-20200723182300527.png)
 
 
 
@@ -19,7 +19,7 @@ and click on the `Series Editor` and you will get a new screen.
 
 
 
-![image-20191215134719941](images/image-20191215134719941.png)
+![image-20200723183210142](images/image-20200723183210142.png)
 
 
 
@@ -32,7 +32,7 @@ If you've done it correctly you will get something that looks like the following
 
 
 
-![](images/image-20191215135107330.png)
+![image-20200723183401630](images/image-20200723183401630.png)
 
 
 
