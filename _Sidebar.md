@@ -35,6 +35,7 @@
 **Misc**
 
 * [[Installation-Synology]]
+* [Bazarr Feature Request](https://bazarr.featureupvote.com/)
 * [Scripts](https://github.com/TRaSH-/Tutorials-FAQ/tree/master/Bazarr)
 
 ------

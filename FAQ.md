@@ -9,6 +9,8 @@
 - [What are Embedded Subtitles](#what-are-embedded-subtitles)
 - [How do I reset my password](#how-do-i-reset-my-password)
 - [Which external subtitles does Bazarr recognize](#which-external-subtitles-does-bazarr-recognize)
+- [I'm missing or want a subtitle provider added to Bazarr](#im-missing-or-want-a-subtitle-provider-added-to-bazarr)
+- [I would like to see the following Feature in Bazarr](#i-would-like-to-see-the-following-feature-in-bazarr)
 
 ### Where can I find the logs or database
 
@@ -137,6 +139,45 @@ Your config.ini can be found in your [in the same location where your logs or da
 Bazarr recognizes the following external subtitles during a disk scan to match which language subtitles you already got.
 
 `.srt`, `.sub`, `.smi`, `.txt`, `.ssa`, `.ass`, `.mpl`, `.vtt`
+
+------
+
+###  I'm missing or want a subtitle provider added to Bazarr
+
+You're missing a subtitle provider or want one added to Bazarr ?
+Well you got several ways to do that.
+
+1. The fastest:
+
+Learn Python and create a provider script for Bazarr.
+
+> You can can look in the source code which [providers](https://github.com/morpheus65535/bazarr/tree/master/libs/subliminal_patch/providers) we got and working on.
+> If you need to write one then you can use the 2 following templates depending what the provider supports.
+>
+> - [API-Template](https://github.com/morpheus65535/bazarr/blob/master/libs/subliminal_patch/providers/napisy24.py)
+> - [Page-Scrapping-Template](https://github.com/morpheus65535/bazarr/blob/master/libs/subliminal_patch/providers/soustitreseu.py) 
+>
+> Where API if supported is preferred.
+> Why ?
+> Easier Error management and Scrapping the site is more resource intensive.
+
+2. The slowest:
+
+[Bazarr Feature Request](https://bazarr.featureupvote.com/)
+
+> First check if no one else already requested it of no one requested it you can create a new Feature Request, make sure to use a clear topic and use a good description and why etc.
+>
+> ***Keep in mind it doesn't mean it will happen, created or added !!!***
+
+------
+
+### I would like to see the following Feature in Bazarr
+
+Go to [Bazarr Feature Request](https://bazarr.featureupvote.com/)
+
+>First check if no one else already requested it of no one requested it you can create a new Feature Request, make sure to use a clear topic and use a good description and why etc.
+>
+>***Keep in mind it doesn't mean it will happen, created or added !!!***
 
 ------
 
