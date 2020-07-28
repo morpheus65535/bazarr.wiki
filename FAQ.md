@@ -169,6 +169,9 @@ Learn Python and create a provider script for Bazarr.
 >
 > ***Keep in mind it doesn't mean it will happen, created or added !!!***
 
+**We highly discourage you from requesting providers in the Discord/Github.**
+**It will be ignored or forgotten !!!**
+
 ------
 
 ### I would like to see the following Feature in Bazarr
