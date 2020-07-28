@@ -214,13 +214,13 @@ Enable or disable the upgrade of manually searched and downloaded subtitles.
 
 #### Anti-Captcha Options
 
+ **Some providers require a Anti-Captcha when using their API.**
+
 ![image-20200723180451078](images/image-20200723180451078.png)
 
 Choose the Anti-Captcha provider you want to use. and add the necessary credentials.
 
 > We recommend [Anti-Captcha.com](https://anti-captcha.com/).
-
- **Some providers require a Anti-Captcha when using their API.**
 
 #### Performance / Optimization
 
