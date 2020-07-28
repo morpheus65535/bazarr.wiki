@@ -157,7 +157,7 @@ Learn Python and create a provider script for Bazarr.
 > - [API-Template](https://github.com/morpheus65535/bazarr/blob/master/libs/subliminal_patch/providers/napisy24.py)
 > - [Page-Scrapping-Template](https://github.com/morpheus65535/bazarr/blob/master/libs/subliminal_patch/providers/soustitreseu.py) 
 >
-> Where API if supported is preferred.
+> If API is supported it is preferred.
 > Why ?
 > Easier Error management and Scrapping the site is more resource intensive.
 
