@@ -77,6 +77,7 @@ Configuration files for Bazarr are stored in `/config`.
 2. Run `sudo git clone https://github.com/morpheus65535/bazarr.git /opt/bazarr`
 3. Install Python requirements using `pip install -r requirements.txt`
 4. Change ownership to your preferred user for running programs (replace both instances of $user)
+   
    `sudo chown -R $user:$user /opt/bazarr`
 
 > (Raspbian) Don't worry about `lxml` not being installed at this step, you have installed the module through `apt-get` anyway.
