@@ -81,7 +81,9 @@ ExecStartPre=/bin/sleep 30
 WantedBy=multi-user.target
 ```
 
-Then you need to enable the service using `sudo systemctl enable bazarr`
+Start the service using `sudo systemctl start bazarr`
+Check if the service is running using `sudo systemctl status bazarr`
+If it's running without errors then you need to enable the service using `sudo systemctl enable bazarr`
 
 #### Upstart script for Debian Ubuntu
 
