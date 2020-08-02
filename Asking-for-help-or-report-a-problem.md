@@ -10,7 +10,7 @@ If you actually found a valid bug please use [Github](https://github.com/morpheu
 - Clearly describe the problem.
 - Briefly describe your setup, including things like your OS and which version of Bazarr (System => Status => About). Upgrade to the latest if possible.
 - Tell us what you've tried already.
-- Use the [[Logging and Log Files]] wiki article how to enable debug logging and where to find them.
+- Use the [[Logging and Log Files]] wiki article how to enable debug logging and where to find them, how to provide them !!!
 - **Don't use screenshots of log files.**
 - **Don't copy/paste log files in the channel without the use of [code blocks](https://support.discord.com/hc/en-us/articles/210298617-Markdown-Text-101-Chat-Formatting-Bold-Italic-Underline-) we still prefer links pastebin or similar to the logs**.
 - **Don't just dump the `bazarr.log` in the channel, Nobody wants to download logs and open them in notepad!**
