@@ -48,6 +48,8 @@ If you installed it in another way in windows you can use the following.
 
 ### Linux
 
+In any case, the user must have a home directory!!!
+
 #### systemd service file for Debian Ubuntu
 
 > **Be aware that this is provided as-is without any support from the team.**
