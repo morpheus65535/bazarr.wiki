@@ -11,6 +11,7 @@
 - [Which external subtitles does Bazarr recognize](#which-external-subtitles-does-bazarr-recognize)
 - [I'm missing or want a subtitle provider added to Bazarr](#im-missing-or-want-a-subtitle-provider-added-to-bazarr)
 - [I would like to see the following Feature in Bazarr](#i-would-like-to-see-the-following-feature-in-bazarr)
+- [Synchronization failed...](#synchronization-failed)
 
 ### Where can I find the logs or database
 
@@ -189,6 +190,18 @@ Go to [Bazarr Feature Request](https://bazarr.featureupvote.com/)
 First check if no one else already requested it of no one requested it you can create a new Feature Request, make sure to use a clear topic and use a good description and why etc.
 
 >***Keep in mind it doesn't mean it will happen, created or added !!!***
+
+------
+
+### Synchronization failed...
+
+If you get the following error or similar
+
+`Synchronization failed; consider passing --max-offset-seconds with a number larger than 600`
+
+This Should be reported to [smacke ffsubsync Github](https://github.com/smacke/ffsubsync).
+
+This isn't a issue we can fix or do anything about it ourselves, So no need to report to us
 
 ------
 
