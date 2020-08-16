@@ -20,6 +20,7 @@
 * [What are Embedded Subtitles](https://github.com/morpheus65535/bazarr/wiki/FAQ#what-are-embedded-subtitles)
 * [How do I reset my password](https://github.com/morpheus65535/bazarr/wiki/FAQ#how-do-i-reset-my-password)
 * [Which external subtitles does Bazarr recognize](https://github.com/morpheus65535/bazarr/wiki/FAQ#which-external-subtitles-does-bazarr-recognize)
+* [Synchronization failed...](https://github.com/morpheus65535/bazarr/wiki/FAQ#synchronization-failed)
 
 ---
 
