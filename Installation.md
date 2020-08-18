@@ -150,7 +150,7 @@ Disclaimer: I don't know how rc.d works so the script is pretty crappy and doesn
 
 4. `cd bazarr`
 
-5. Install Python requirements using `pip install -r requirements.txt`
+5. Install Python requirements using `python3 -m pip install -r requirements.txt`
 
    > If you get this error message: `pip: Command not found`, you can refer to [#642](https://github.com/morpheus65535/bazarr/issues/642).
 
