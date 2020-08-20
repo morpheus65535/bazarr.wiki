@@ -1,5 +1,6 @@
 - [Using Nginx and /bazarr/ base url](#using-nginx-and-bazarr-base-url)
 - [Using Apache 2.3.12 or greater and /bazarr/ base url](#using-apache-2312-or-greater-and-bazarr-base-url)
+- [Using Authelia authentication](#using-authelia-authentication)
 - [Dockers](#dockers)
 
 ### Using Nginx and /bazarr/ base url
@@ -45,6 +46,26 @@
     ProxyPassReverse "/bazarr/" "http://127.0.0.1:6767/bazarr/"
 
 </VirtualHost
+```
+
+### Using Authelia authentication
+
+> *Note: The default buffer_size is 4096, double that seems to fix any loading issues with Bazarr.*
+
+```
+access_control:
+  default_policy:
+  rules:
+    - domain:
+        - bazarr.<domain>.com
+      resources:
+        - '^/api/.*$'
+      policy: bypass
+
+server:
+  read_buffer_size: 8192
+  write_buffer_size: 8192
+  path: authelia
 ```
 
 ### Dockers
