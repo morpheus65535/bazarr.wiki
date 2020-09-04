@@ -19,7 +19,7 @@ The start menu shortcut (it opens the web UI) won't work anymore if you change B
 
 Bazarr installed through this installer won't update from any other branch other than master. If you've hard coded something else in `config.ini`, you must change it back to `master`.
 
-or you can run it from source the following way.
+**or you can run it from source the following way:**
 
 bazarr requires Python 3.7 or greater and can be run from source. This will use *git* as the updater, so make sure that it's installed.
 
