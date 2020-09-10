@@ -4,7 +4,7 @@
 - [Subtitles](#subtitles)
 - [Languages](#languages)
 - [Providers](#providers)
-- [Notifications](notifications)
+- [Notifications](#notifications)
 - [Scheduler](#scheduler)
 
 ### General
