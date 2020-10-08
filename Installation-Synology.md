@@ -126,21 +126,21 @@ Then you ssh into your Synology and you type one of the the following depending 
 
 ###### Stable build:
 hotio/bazarr
->`sudo docker run -d --name Bazarr -v /volume1/docker/config/bazarr:/config -v /volume1/data/media:/data/media -e PUID=1026 -e PGID=101 -p 6767:6767 hotio/bazarr:latest`
+>`sudo docker run -d --name bazarr -v /volume1/docker/config/bazarr:/config -v /volume1/data/media:/data/media -e PUID=1026 -e PGID=101 -p 6767:6767 hotio/bazarr:latest`
 
 linuxserver/bazarr
->`sudo docker run -d --name Bazarr -v /volume1/docker/config/bazarr:/config -v /volume1/data/media:/data/media -e PUID=1026 -e PGID=101 -p 6767:6767 linuxserver/bazarr:latest`
+>`sudo docker run -d --name bazarr -v /volume1/docker/config/bazarr:/config -v /volume1/data/media:/data/media -e PUID=1026 -e PGID=101 -p 6767:6767 linuxserver/bazarr:latest`
 
 ###### Development build:
 hotio/bazarr
->`sudo docker run -d --name Bazarr -v /volume1/docker/config/bazarr:/config -v /volume1/data/media:/data/media -e PUID=1026 -e PGID=101 -p 6767:6767 hotio/bazarr:nightly
+>`sudo docker run -d --name bazarr -v /volume1/docker/config/bazarr:/config -v /volume1/data/media:/data/media -e PUID=1026 -e PGID=101 -p 6767:6767 hotio/bazarr:nightly`
 
 linuxserver/bazarr
->`sudo docker run -d --name Bazarr -v /volume1/docker/config/bazarr:/config -v /volume1/data/media:/data/media -e PUID=1026 -e PGID=101 -p 6767:6767 linuxserver/bazarr:nightly
+>`sudo docker run -d --name bazarr -v /volume1/docker/config/bazarr:/config -v /volume1/data/media:/data/media -e PUID=1026 -e PGID=101 -p 6767:6767 linuxserver/bazarr:nightly`
 
 **Extra info:**
 
->`--name Bazarr` = Container name.
+>`--name bazarr` = Container name.
 `-v /volume1/docker/config/bazarr:/config` = Your path to your config location.
 `-v /volume1/data/media:/data/media` = Your path to your tv shows/series and movies.
 `-e PUID=1026` = Your PUID (*that we found earlier*).
