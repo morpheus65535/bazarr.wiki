@@ -44,8 +44,8 @@ Feel free to use any of the following well maintained images, in no particular o
 ### [hotio/bazarr](https://hub.docker.com/r/hotio/bazarr)
 
 Maintained by: [hotio](https://github.com/hotio)  
-Available tags: `latest` (=`stable`), `unstable`  
-Versioned tags: `stable-0.8.3.4`, `unstable-8d9023af80974ff09fef3fb8b5f2c51a4923de1f`  
+Available tags: `latest` (=`stable`), `nightly`  
+Versioned tags: `stable-0.8.3.4`, `nightly-8d9023af80974ff09fef3fb8b5f2c51a4923de1f`  
 Updates: `every 30 minutes for apps and every hour for upstream image updates`
 
 Configuration files for Bazarr are stored in `/config/app`. 
