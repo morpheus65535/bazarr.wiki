@@ -21,4 +21,4 @@
 
 ## Misc
 
-- [Collection of Custom Post-Processing Scripts](https://trash-.github.io/Tutorials-FAQ/Bazarr/scripts/)
+- [Collection of Custom Post-Processing Scripts](https://trash-guides.info/Bazarr/scripts/)
