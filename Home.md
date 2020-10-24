@@ -1,24 +1,24 @@
-The Bazarr wiki should help guide you through installation and setup as well as help resolve common problems and answer frequently asked questions.
+# The Bazarr wiki should help guide you through installation and setup as well as help resolve common problems and answer frequently asked questions
 
-### Getting Started ###
+## Getting Started
 
 - [[Installation]]
 - [[Setup Guide]]
 - [[Autostart on Linux-Windows-MacOS-FreeBSD]]
 
-### Troubleshooting ###
+## Troubleshooting
 
 - [[Asking for help or report a problem]]
 - [[Logging and Log Files]]
 - [[FAQ]]
 
-### Additional Configuration ###
+## Additional Configuration
 
 - [[Settings]]
 - [[Performance Tuning]]
 - [[First time installation configuration]]
 - [[Reverse Proxy Help]]
 
-### Misc ###
+## Misc
 
-- [Collection of Custom Post-Processing Scripts](https://github.com/TRaSH-/Tutorials-FAQ/tree/master/Bazarr)
+- [Collection of Custom Post-Processing Scripts](https://trash-.github.io/Tutorials-FAQ/Bazarr/scripts/)
