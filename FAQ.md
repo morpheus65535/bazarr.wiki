@@ -1,19 +1,19 @@
 # FAQ
 
-    - [Where can I find the logs or database](#where-can-i-find-the-logs-or-database)
-    - [This path doesn't seems to be valid](#this-path-doesnt-seems-to-be-valid)
-    - [Why (or) do I need the Anti-Captcha](#why-or-do-i-need-the-anti-captcha)
-    - [Why doesn't Bazarr find any subtitles](#why-doesnt-bazarr-find-any-subtitles)
-    - [How do I enable the debug log](#how-do-i-enable-the-debug-log)
-    - [How to report a problem](#how-to-report-a-problem)
-    - [I'm a cloud user or run on a low powered device](#im-a-cloud-user-or-run-on-a-low-powered-device)
-    - [What are Forced Subtitles](#what-are-forced-subtitles)
-    - [What are Embedded Subtitles](#what-are-embedded-subtitles)
-    - [How do I reset my password](#how-do-i-reset-my-password)
-    - [Which external subtitles does Bazarr recognize](#which-external-subtitles-does-bazarr-recognize)
-    - [I'm missing or want a subtitle provider added to Bazarr](#im-missing-or-want-a-subtitle-provider-added-to-bazarr)
-    - [I would like to see the following Feature in Bazarr](#i-would-like-to-see-the-following-feature-in-bazarr)
-    - [Synchronization failed...](#synchronization-failed)
+- [Where can I find the logs or database](#where-can-i-find-the-logs-or-database)
+- [This path doesn't seems to be valid](#this-path-doesnt-seems-to-be-valid)
+- [Why (or) do I need the Anti-Captcha](#why-or-do-i-need-the-anti-captcha)
+- [Why doesn't Bazarr find any subtitles](#why-doesnt-bazarr-find-any-subtitles)
+- [How do I enable the debug log](#how-do-i-enable-the-debug-log)
+- [How to report a problem](#how-to-report-a-problem)
+- [I'm a cloud user or run on a low powered device](#im-a-cloud-user-or-run-on-a-low-powered-device)
+- [What are Forced Subtitles](#what-are-forced-subtitles)
+- [What are Embedded Subtitles](#what-are-embedded-subtitles)
+- [How do I reset my password](#how-do-i-reset-my-password)
+- [Which external subtitles does Bazarr recognize](#which-external-subtitles-does-bazarr-recognize)
+- [I'm missing or want a subtitle provider added to Bazarr](#im-missing-or-want-a-subtitle-provider-added-to-bazarr)
+- [I would like to see the following Feature in Bazarr](#i-would-like-to-see-the-following-feature-in-bazarr)
+- [Synchronization failed...](#synchronization-failed)
 
 ## Where can I find the logs or database
 
