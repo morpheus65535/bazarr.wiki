@@ -1,9 +1,5 @@
 - [Where can I find the logs or database](#where-can-i-find-the-logs-or-database)
 - [This path doesn't seems to be valid](#this-path-doesnt-seems-to-be-valid)
-    - [Windows:](#windows)
-    - [Docker:](#docker)
-    - [Docker & Synology when mixing packages with dockers:](#docker--synology-when-mixing-packages-with-dockers)
-  - [NOTE:](#note)
 - [Why (or) do I need the Anti-Captcha](#why-or-do-i-need-the-anti-captcha)
 - [Why doesn't Bazarr find any subtitles](#why-doesnt-bazarr-find-any-subtitles)
 - [How do I enable the debug log](#how-do-i-enable-the-debug-log)
@@ -64,6 +60,10 @@ This can be for various reasons we've collected the the most common ones dependi
 >  *If you're using docker and get this warning and need help with it provide us with the docker compose or docker build command of Bazarr and Sonarr/Radarr !!!*
 >
 >  *If you're using a system with a GUI(Synology, unRAID, OMV, etc.) to configure docker use one of the following from terminal(puTTy) to get the docker compose or docker build command.*`
+>
+>  `sudo docker run --rm -v /var/run/docker.sock:/var/run/docker.sock assaflavie/runlike CONTAINER_NAME`
+>
+>  *or*
 >
 >  `sudo docker run --rm -v /var/run/docker.sock:/var/run/docker.sock red5d/docker-autocompose CONTAINER_NAME`
 >
@@ -150,7 +150,7 @@ Bazarr recognizes the following external subtitles during a disk scan to match w
 
 ------
 
-### I'm missing or want a subtitle provider added to Bazarr
+###  I'm missing or want a subtitle provider added to Bazarr
 
 You're missing a subtitle provider or want one added to Bazarr ?
 Well you got several ways to do that.
@@ -163,11 +163,12 @@ You can can look in the source code which [providers](https://github.com/morpheu
 If you need to write one then you can use the 2 following templates depending what the provider supports.
 
 - [API-Template](https://github.com/morpheus65535/bazarr/blob/master/libs/subliminal_patch/providers/napisy24.py)
-- [Page-Scrapping-Template](https://github.com/morpheus65535/bazarr/blob/master/libs/subliminal_patch/providers/soustitreseu.py)
+- [Page-Scrapping-Template](https://github.com/morpheus65535/bazarr/blob/master/libs/subliminal_patch/providers/soustitreseu.py) 
 
 > If API is supported it is preferred.
 > Why ?
 > Easier Error management and Scrapping the site is more resource intensive.
+
 
 2. The slowest:
 
@@ -176,6 +177,7 @@ If you need to write one then you can use the 2 following templates depending wh
 First check if no one else already requested it of no one requested it you can create a new Feature Request, make sure to use a clear topic and use a good description and why etc.
 
 > **Keep in mind it doesn't mean it will happen, created or added !!!**
+
 > **We highly discourage you from requesting providers in the Discord/Github.**
 > **It will be ignored or forgotten !!!**
 
@@ -202,3 +204,4 @@ This Should be reported to [smacke ffsubsync Github](https://github.com/smacke/f
 This isn't a issue we can fix or do anything about it ourselves, So no need to report to us
 
 ------
+
