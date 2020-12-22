@@ -13,7 +13,7 @@ To install Bazarr on Windows 7 or greater, just use our automated installer: [Ba
 
 If you install Bazarr in the `Program Files` directory, the account under which it runs **must have administrative privileges** for Bazarr to be able to update itself.
 
-Bazarr settings, logs and db are stored in `C:\ProgramData\Bazarr`.
+Bazarr settings, logs and db are stored in `C:\ProgramData\Bazarr`. Keep in mind you'll need to change permission on this directory if you change Bazarr service account to something else than System.
 
 The start menu shortcut (it opens the web UI) won't work anymore if you change Bazarr listening port or IP address.
 
