@@ -191,7 +191,7 @@ If you have left over `*.synced.*` files or if you get the following error or si
 
 `Synchronization failed; consider passing --max-offset-seconds with a number larger than 600`
 
-This Should be reported to [smacke ffsubsync Github](https://github.com/smacke/ffsubsync).
+This Should be reported to [smacke ffsubsync Github](https://github.com/smacke/ffsubsync) by providing the subtitles synchronization debug log that is created by enabling `Subtitles synchronization debugging` in Settings-->Subtitles.
 
 This isn't a issue we can fix or do anything about it ourselves, So no need to report to us
 
