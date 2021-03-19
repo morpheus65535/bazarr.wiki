@@ -295,6 +295,8 @@ Only runs Post-processing  if the score is below your chosen score.
 
 Enter in this field the script or binary path to execute with the desired arguments. Please be aware that double-quote could be necessary around arguments.
 
+**Be aware that your command cannot start or end with quote/double-quote. You must append something like ` 2>&1` to the end of your command.**
+
 ------
 
 ### Languages
